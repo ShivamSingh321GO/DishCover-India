@@ -1,0 +1,3214 @@
+{
+    "states": [
+        {
+            "id": "PB",
+            "name": "Punjab",
+            "mapAnchor": {
+                "x": 0.36,
+                "y": 0.25
+            }
+        },
+        {
+            "id": "WB",
+            "name": "West Bengal",
+            "mapAnchor": {
+                "x": 0.72,
+                "y": 0.45
+            }
+        },
+        {
+            "id": "GJ",
+            "name": "Gujarat",
+            "mapAnchor": {
+                "x": 0.18,
+                "y": 0.48
+            }
+        },
+        {
+            "id": "TN",
+            "name": "Tamil Nadu",
+            "mapAnchor": {
+                "x": 0.4,
+                "y": 0.82
+            }
+        }
+    ],
+    "dishes": [
+        {
+            "id": "chicken-curry",
+            "stateID": "PB",
+            "name": "Chicken Curry",
+            "imageName": "chopped-rawchicken",
+            "subtitle": "Spicy and flavorful Punjabi chicken curry",
+            "history": "A staple North Indian dish, this Punjabi chicken curry is known for its rich onion-tomato gravy and aromatic spices.",
+            "ingredients": [
+                "Chicken \u2014 \u00bd kg",
+                "Oil \u2014 2 tbsp",
+                "Onion \u2014 2",
+                "Tomato \u2014 2",
+                "Garlic \u2014 5 cloves",
+                "Bay Leaf \u2014 1",
+                "Cloves \u2014 3",
+                "Turmeric \u2014 \u00bd tsp",
+                "Coriander \u2014 1 tsp",
+                "Red Chilli \u2014 \u00bd tsp",
+                "Salt \u2014 1 tsp",
+                "Water \u2014 1 cup"
+            ],
+            "steps": [
+                {
+                    "id": "s1",
+                    "title": "Oil",
+                    "instruction": "Step 1: Add oil to the wok",
+                    "ingredientLabel": "Oil"
+                },
+                {
+                    "id": "s2",
+                    "title": "Cloves",
+                    "instruction": "Step 2: Add cloves to the wok",
+                    "ingredientLabel": "Cloves"
+                },
+                {
+                    "id": "s3",
+                    "title": "Bay Leaves",
+                    "instruction": "Step 3: Add bay leaves to the wok",
+                    "ingredientLabel": "Bay Leaves"
+                },
+                {
+                    "id": "s4",
+                    "title": "Onions",
+                    "instruction": "Step 4: Add chopped onions to the wok",
+                    "ingredientLabel": "Onions"
+                },
+                {
+                    "id": "s5",
+                    "title": "Garlic",
+                    "instruction": "Step 5: Add chopped garlic to the wok",
+                    "ingredientLabel": "Garlic"
+                },
+                {
+                    "id": "s6",
+                    "title": "Fry",
+                    "instruction": "Step 6: Fry for a few minutes",
+                    "ingredientLabel": "Spoon"
+                },
+                {
+                    "id": "s7",
+                    "title": "Tomatoes",
+                    "instruction": "Step 7: Add chopped tomatoes to the wok",
+                    "ingredientLabel": "Tomatoes"
+                },
+                {
+                    "id": "s8",
+                    "title": "Salt",
+                    "instruction": "Step 8: Add salt to the wok",
+                    "ingredientLabel": "Salt"
+                },
+                {
+                    "id": "s9",
+                    "title": "Turmeric",
+                    "instruction": "Step 9: Add turmeric powder to the wok",
+                    "ingredientLabel": "Turmeric"
+                },
+                {
+                    "id": "s10",
+                    "title": "Coriander",
+                    "instruction": "Step 10: Add coriander powder to the wok",
+                    "ingredientLabel": "Coriander"
+                },
+                {
+                    "id": "s11",
+                    "title": "Red Chilli",
+                    "instruction": "Step 11: Add red chilly powder to the wok",
+                    "ingredientLabel": "Red Chilli"
+                },
+                {
+                    "id": "s12",
+                    "title": "Fry",
+                    "instruction": "Step 12: Fry for a few minutes",
+                    "ingredientLabel": "Spoon"
+                },
+                {
+                    "id": "s13",
+                    "title": "Water",
+                    "instruction": "Step 13: Add water to the wok",
+                    "ingredientLabel": "Water"
+                },
+                {
+                    "id": "s14",
+                    "title": "Chicken",
+                    "instruction": "Step 14: Add chopped chicken to the wok",
+                    "ingredientLabel": "Chicken"
+                },
+                {
+                    "id": "s15",
+                    "title": "Finish",
+                    "instruction": "Step 15: Fry until cooked",
+                    "ingredientLabel": "Spoon"
+                }
+            ]
+        },
+        {
+            "id": "punjabi-lassi",
+            "stateID": "PB",
+            "name": "Punjabi Lassi",
+            "imageName": "punjabi-lassi",
+            "subtitle": "Creamy and refreshing yogurt drink",
+            "history": "A quintessential Punjabi drink made by blending thick yogurt with sugar or salt and topped with malai.",
+            "ingredients": [
+                "Thick Yogurt \u2014 2 cups",
+                "Sugar \u2014 4 tbsp",
+                "Ice Cubes \u2014 \u00bd cup",
+                "Cardamom Powder \u2014 \u00bd tsp",
+                "Malai \u2014 2 tbsp"
+            ],
+            "steps": []
+        },
+        {
+            "id": "amritsari-kulche",
+            "stateID": "PB",
+            "name": "Amritsari Kulche",
+            "imageName": "Amritsari-kulche-with-chole",
+            "subtitle": "Crispy stuffed bread with spicy chickpeas",
+            "history": "A world-famous Amritsari specialty, these flaky breads are stuffed with potatoes and spices, cooked in a tandoor.",
+            "ingredients": [
+                "Maida \u2014 2 cups",
+                "Boiled Potatoes \u2014 3 large",
+                "Onions \u2014 1 medium",
+                "Green Chillies \u2014 2",
+                "Butter \u2014 50g",
+                "Chole \u2014 1 bowl"
+            ],
+            "steps": []
+        },
+        {
+            "id": "aloo-paratha",
+            "stateID": "PB",
+            "name": "Aloo Paratha",
+            "imageName": "Aloo-paratha",
+            "subtitle": "Classic wheat flatbread stuffed with potatoes",
+            "history": "A staple breakfast in Punjab, these parathas are generously stuffed with spiced mashed potatoes and served with white butter.",
+            "ingredients": [
+                "Wheat Flour \u2014 2 cups",
+                "Boiled Potatoes \u2014 2 medium",
+                "Coriander \u2014 2 tbsp",
+                "Garam Masala \u2014 1 tsp",
+                "Ghee \u2014 for frying"
+            ],
+            "steps": []
+        },
+        {
+            "id": "dhokla",
+            "stateID": "GJ",
+            "name": "Khaman Dhokla",
+            "imageName": "dhokla-guj",
+            "subtitle": "Soft and spongy steamed snack",
+            "history": "A popular Gujarati snack made from fermented chickpea batter, seasoned with mustard seeds and curry leaves.",
+            "ingredients": [
+                "Gram Flour \u2014 1 cup",
+                "Yogurt \u2014 \u00bd cup",
+                "Ginger-Green Chilli Paste \u2014 1 tsp",
+                "Eno \u2014 1 tsp",
+                "Mustard Seeds \u2014 1 tsp"
+            ],
+            "steps": []
+        },
+        {
+            "id": "fafda-jalebi",
+            "stateID": "GJ",
+            "name": "Fafda Jalebi",
+            "imageName": "fafda-jalebi-guj",
+            "subtitle": "Crunchy snack with sweet jalebis",
+            "history": "A classic Sunday breakfast in Gujarat, combining salty, crunchy fafda with sweet, juicy jalebis.",
+            "ingredients": [
+                "Besan \u2014 1 cup",
+                "Carom Seeds \u2014 \u00bd tsp",
+                "Maida \u2014 1 cup",
+                "Sugar Syrup \u2014 1 bowl",
+                "Saffron \u2014 a pinch"
+            ],
+            "steps": []
+        },
+        {
+            "id": "aam-ras",
+            "stateID": "GJ",
+            "name": "Aam Ras",
+            "imageName": "aam-ras-guj",
+            "subtitle": "Sweet mango pulp",
+            "history": "A seasonal delight made from pureed Alphonso or Kesar mangoes, often served with hot puris.",
+            "ingredients": [
+                "Ripe Mangoes \u2014 4",
+                "Milk \u2014 \u00bc cup",
+                "Sugar \u2014 2 tbsp",
+                "Cardamom Powder \u2014 \u00bc tsp"
+            ],
+            "steps": []
+        },
+        {
+            "id": "idli",
+            "stateID": "TN",
+            "name": "Idli",
+            "imageName": "idli-Tamil",
+            "subtitle": "Steamed savory rice cakes",
+            "history": "A South Indian staple breakfast made by steaming a fermented batter of rice and de-husked black lentils.",
+            "ingredients": [
+                "Parboiled Rice \u2014 2 cups",
+                "Urad Dal \u2014 \u00bd cup",
+                "Fenugreek Seeds \u2014 \u00bd tsp",
+                "Salt \u2014 1 tsp"
+            ],
+            "steps": []
+        },
+        {
+            "id": "masala-dosa",
+            "stateID": "TN",
+            "name": "Masala Dosa",
+            "imageName": "Masala-dosa-with-chutney",
+            "subtitle": "Crispy crepe stuffed with spicy potatoes",
+            "history": "A popular South Indian dish consisting of a thin crepe made from fermented rice and lentil batter, filled with a potato masala.",
+            "ingredients": [
+                "Rice \u2014 2 cups",
+                "Urad Dal \u2014 \u00bd cup",
+                "Potatoes \u2014 3 boiled",
+                "Onions \u2014 1 sliced",
+                "Mustard Seeds \u2014 \u00bd tsp",
+                "Curry Leaves \u2014 1 sprig"
+            ],
+            "steps": []
+        },
+        {
+            "id": "sambhar",
+            "stateID": "TN",
+            "name": "Sambhar",
+            "imageName": "sambhar-tamil",
+            "subtitle": "Lentil-based vegetable stew",
+            "history": "A flavorful South Indian stew made with pigeon peas, tamarind, and a special blend of spices called sambar powder.",
+            "ingredients": [
+                "Toor Dal \u2014 1 cup",
+                "Tamarind \u2014 1 lemon-sized ball",
+                "Mixed Vegetables \u2014 1 bowl",
+                "Sambar Powder \u2014 2 tbsp",
+                "Asafoetida \u2014 a pinch"
+            ],
+            "steps": []
+        },
+        {
+            "id": "rasgulla",
+            "stateID": "WB",
+            "name": "Rasgulla",
+            "imageName": "Rasgulla-final",
+            "subtitle": "Soft chhena dumplings in sugar syrup",
+            "history": "A beloved Bengali sweet made from fresh chhena balls simmered in light sugar syrup.",
+            "ingredients": [
+                "Milk \u2014 1 L",
+                "Vinegar \u2014 2 tsp",
+                "Sugar \u2014 1 cup",
+                "Water \u2014 4 cups"
+            ],
+            "steps": [
+                {
+                    "id": "s1",
+                    "title": "Milk",
+                    "instruction": "Step 1: Add milk to the wok",
+                    "ingredientLabel": "Milk"
+                },
+                {
+                    "id": "s2",
+                    "title": "Vinegar",
+                    "instruction": "Add vinegar powder into the wok to make a paneer",
+                    "ingredientLabel": "Vinegar"
+                },
+                {
+                    "id": "s3",
+                    "title": "Curdle",
+                    "instruction": "Use the fry spoon and stir the milk to make it a paneer",
+                    "ingredientLabel": "Spoon"
+                },
+                {
+                    "id": "s4",
+                    "title": "Drain",
+                    "instruction": "Place the paneer on the plate to drain",
+                    "ingredientLabel": "Plate"
+                },
+                {
+                    "id": "s5",
+                    "title": "Mesh",
+                    "instruction": "Mesh the paneer using the fry spoon until smooth",
+                    "ingredientLabel": "Spoon"
+                },
+                {
+                    "id": "step6",
+                    "title": "Shape",
+                    "instruction": "Tap on the meshed paneer to make it's balls",
+                    "ingredientLabel": "Hands"
+                },
+                {
+                    "id": "step7",
+                    "title": "Water",
+                    "instruction": "Add water to the wok to prepare sugar syrup",
+                    "ingredientLabel": "Water"
+                },
+                {
+                    "id": "step8",
+                    "title": "Sugar",
+                    "instruction": "Add sugar crystals to the wok",
+                    "ingredientLabel": "Sugar"
+                },
+                {
+                    "id": "step9",
+                    "title": "Syrup",
+                    "instruction": "Stir the sugar syrup using the fry spoon",
+                    "ingredientLabel": "Spoon"
+                },
+                {
+                    "id": "step10",
+                    "title": "Cook",
+                    "instruction": "Add paneer balls to the boiling syrup",
+                    "ingredientLabel": "Wok"
+                }
+            ]
+        },
+        {
+            "id": "rasmalai",
+            "stateID": "WB",
+            "name": "Rasmalai",
+            "imageName": "rasmalai",
+            "subtitle": "Soft cottage cheese dumplings in saffron milk",
+            "history": "A decadent dessert where soft chhena patties are soaked in thickened, sweetened, and flavored milk.",
+            "ingredients": [
+                "Chhena \u2014 250g",
+                "Milk \u2014 1 L",
+                "Sugar \u2014 \u00bd cup",
+                "Saffron \u2014 10-12 strands",
+                "Pistachios \u2014 1 tbsp chopped"
+            ],
+            "steps": []
+        },
+        {
+            "id": "mishti-doi",
+            "stateID": "WB",
+            "name": "Mishti Doi",
+            "imageName": "mishti-doi",
+            "subtitle": "Classic Bengali sweetened yogurt",
+            "history": "Traditional fermented sweet yogurt from the Bengal region, typically set in earthen pots for an earthy flavor.",
+            "ingredients": [
+                "Milk \u2014 1 L",
+                "Jaggery or Sugar \u2014 \u00bd cup",
+                "Yogurt Culture \u2014 2 tbsp"
+            ],
+            "steps": []
+        },
+        {
+            "id": "hr-hr1",
+            "stateID": "HR",
+            "name": "Bajre Ki Khichdi",
+            "imageName": "fork.knife",
+            "subtitle": "Pearl millet porridge",
+            "history": "A traditional winter staple in Haryana, made slowly over low heat to bring out the nutty flavor of bajra.",
+            "ingredients": [
+                "1 tsp Bajra (Pearl Millet)",
+                "1 cup Moong Dal",
+                "2 tbsp Ghee",
+                "1 tsp Salt"
+            ],
+            "steps": []
+        },
+        {
+            "id": "hr-hr2",
+            "stateID": "HR",
+            "name": "Besan Ki Roti",
+            "imageName": "fork.knife",
+            "subtitle": "Millet flatbread",
+            "history": "A wholesome bread that has fueled farmers and workers historically.",
+            "ingredients": [
+                "1 cup Besan (Gram Flour)",
+                "1 cup Wheat Flour",
+                "1 tsp Green Chilies",
+                "1 tsp Coriander",
+                "1 tsp Salt"
+            ],
+            "steps": []
+        },
+        {
+            "id": "hr-hr3",
+            "stateID": "HR",
+            "name": "Kadhi Pakora",
+            "imageName": "fork.knife",
+            "subtitle": "Yogurt curry with fritters",
+            "history": "Haryana's homestyle kadhi uses sour yogurt and gram flour with deep-fried onion pakoras.",
+            "ingredients": [
+                "1 cup Besan",
+                "1/2 cup Yogurt",
+                "2 medium chopped Onions",
+                "2 tbsp Mustard Seeds",
+                "1 tsp Turmeric"
+            ],
+            "steps": []
+        },
+        {
+            "id": "hr-hr4",
+            "stateID": "HR",
+            "name": "Singri Ki Sabzi",
+            "imageName": "fork.knife",
+            "subtitle": "Dried beans curry",
+            "history": "Singri or Sangri is a desert bean native to the region, often cooked dry with spices.",
+            "ingredients": [
+                "1 cup Singri beans",
+                "1 tsp Amchur (Mango powder)",
+                "1 tsp Chili powder",
+                "2 tbsp Mustard oil",
+                "1 tsp Coriander powder"
+            ],
+            "steps": []
+        },
+        {
+            "id": "hr-hr5",
+            "stateID": "HR",
+            "name": "Malpua",
+            "imageName": "fork.knife",
+            "subtitle": "Sweet fried pancake",
+            "history": "A rich festive dessert enjoyed during Holi and Diwali.",
+            "ingredients": [
+                "1 cup Flour",
+                "1 tsp Fennel seeds",
+                "1 tsp Sugar syrup",
+                "1/2 cup Milk",
+                "2 tbsp Ghee"
+            ],
+            "steps": []
+        },
+        {
+            "id": "hp-hp1",
+            "stateID": "HP",
+            "name": "Madra",
+            "imageName": "fork.knife",
+            "subtitle": "Yogurt and chickpea curry",
+            "history": "A delicacy from the Chamba region representing the Pahari culinary heritage, commonly served in Dhaam (festive meals).",
+            "ingredients": [
+                "100g Chickpeas",
+                "1/2 cup Yogurt",
+                "1 tsp Cloves",
+                "1/2 cup Cinnamon",
+                "1 tsp Cardamom"
+            ],
+            "steps": []
+        },
+        {
+            "id": "hp-hp2",
+            "stateID": "HP",
+            "name": "Dhaam",
+            "imageName": "fork.knife",
+            "subtitle": "Festive traditional platter",
+            "history": "A complete traditional meal comprising rice, dal, and sweet rice cooked by special chefs called Botis.",
+            "ingredients": [
+                "1 cup Rice",
+                "1 cup Lentils",
+                "1 tsp Jaggery",
+                "2 tbsp Ghee",
+                "1 tsp Spices"
+            ],
+            "steps": []
+        },
+        {
+            "id": "hp-hp3",
+            "stateID": "HP",
+            "name": "Tudkiya Bhath",
+            "imageName": "fork.knife",
+            "subtitle": "Spiced rice with potatoes",
+            "history": "A Himachali style pulao cooked with lentils, potatoes, and yogurt, offering a burst of flavors.",
+            "ingredients": [
+                "1 cup Rice",
+                "1 cup Lentils",
+                "200g Potatoes",
+                "1/2 cup Yogurt",
+                "1 tsp Garam Masala"
+            ],
+            "steps": []
+        },
+        {
+            "id": "hp-hp4",
+            "stateID": "HP",
+            "name": "Bhey",
+            "imageName": "fork.knife",
+            "subtitle": "Spicy lotus stems",
+            "history": "A deeply flavorful dish made with lotus stems, boiled and then stir-fried with ginger, garlic, and gram flour.",
+            "ingredients": [
+                "1 tsp Lotus stems",
+                "1 cup Gram flour",
+                "2 medium chopped Onions",
+                "1 tbsp paste of Ginger",
+                "1 tbsp paste of Garlic"
+            ],
+            "steps": []
+        },
+        {
+            "id": "hp-hp5",
+            "stateID": "HP",
+            "name": "Siddu",
+            "imageName": "fork.knife",
+            "subtitle": "Stuffed steamed bread",
+            "history": "A local bread made from wheat flour and stuffed with walnut or opium seed paste, typically eaten with ghee.",
+            "ingredients": [
+                "1 cup Wheat flour",
+                "2 units Walnuts",
+                "2 units Yeast",
+                "2 tbsp Ghee"
+            ],
+            "steps": []
+        },
+        {
+            "id": "jk-jk1",
+            "stateID": "JK",
+            "name": "Rogan Josh",
+            "imageName": "fork.knife",
+            "subtitle": "Aromatic lamb curry",
+            "history": "A staple of Kashmiri cuisine, this rich lamb dish was brought to the region by the Mughals and features profound, warming spices.",
+            "ingredients": [
+                "500g Lamb",
+                "1 tsp Kashmiri red chilies",
+                "1 tsp Fennel powder",
+                "1 tsp Ginger powder",
+                "1/2 cup Yogurt"
+            ],
+            "steps": []
+        },
+        {
+            "id": "jk-jk2",
+            "stateID": "JK",
+            "name": "Yakhni",
+            "imageName": "fork.knife",
+            "subtitle": "Yogurt-based mutton curry",
+            "history": "An authentic Kashmiri dish made with yogurt and a delicate blend of aromatics, omitting onion and garlic.",
+            "ingredients": [
+                "500g Mutton",
+                "1/2 cup Yogurt",
+                "1 tsp Cardamom",
+                "1 tsp Cloves",
+                "1 tsp Fennel seeds"
+            ],
+            "steps": []
+        },
+        {
+            "id": "jk-jk3",
+            "stateID": "JK",
+            "name": "Dum Aloo",
+            "imageName": "fork.knife",
+            "subtitle": "Slow-cooked baby potatoes",
+            "history": "A vegetarian delight from the Kashmir valley where potatoes are deep-fried and simmered in a red spicy gravy.",
+            "ingredients": [
+                "200g Baby potatoes",
+                "2 tbsp Mustard oil",
+                "1 tsp Kashmiri chilies",
+                "1 tsp Fennel",
+                "1 tsp Ginger powder"
+            ],
+            "steps": []
+        },
+        {
+            "id": "jk-jk4",
+            "stateID": "JK",
+            "name": "Nadru Yakhni",
+            "imageName": "fork.knife",
+            "subtitle": "Lotus stem in yogurt gravy",
+            "history": "A popular vegetarian counterpart to the meat Yakhni, utilizing the fresh lotus stems found in Dal Lake.",
+            "ingredients": [
+                "1 tsp Lotus stems",
+                "1/2 cup Yogurt",
+                "A handful of Bay leaves",
+                "1/2 cup Cinnamon",
+                "2 tbsp Ghee"
+            ],
+            "steps": []
+        },
+        {
+            "id": "jk-jk5",
+            "stateID": "JK",
+            "name": "Kahwa",
+            "imageName": "fork.knife",
+            "subtitle": "Traditional green tea",
+            "history": "A fragrant, soul-warming tea made with saffron, cinnamon, and Kashmiri roses, served garnished with crushed almonds.",
+            "ingredients": [
+                "A handful of Green tea leaves",
+                "1 tsp Saffron",
+                "1 tsp Cardamom",
+                "2 tbsp Almonds",
+                "1/2 cup Cinnamon"
+            ],
+            "steps": []
+        },
+        {
+            "id": "la-la1",
+            "stateID": "LA",
+            "name": "Thukpa",
+            "imageName": "fork.knife",
+            "subtitle": "Noodle soup",
+            "history": "A Tibetan-origin noodle soup that acts as a primary comfort food during the freezing Ladakhi winters.",
+            "ingredients": [
+                "1 piece Noodles",
+                "200g Vegetables/Meat",
+                "2 medium chopped Onion",
+                "1 tbsp paste of Garlic",
+                "2 large diced Tomato"
+            ],
+            "steps": []
+        },
+        {
+            "id": "la-la2",
+            "stateID": "LA",
+            "name": "Momos",
+            "imageName": "fork.knife",
+            "subtitle": "Stuffed dumplings",
+            "history": "Brought via the Silk Route, momos are beloved across the Himalayas, filled with meat, cheese, or vegetables.",
+            "ingredients": [
+                "1 cup Flour",
+                "200g Minced meat/Cabbage",
+                "2 medium chopped Onions",
+                "1 tbsp paste of Garlic",
+                "1/2 cup Soy sauce"
+            ],
+            "steps": []
+        },
+        {
+            "id": "la-la3",
+            "stateID": "LA",
+            "name": "Skyu",
+            "imageName": "fork.knife",
+            "subtitle": "Traditional pasta dish",
+            "history": "A heavily local dish of thumb-sized pasta kneaded from wheat flour, cooked in a thick soup with root vegetables.",
+            "ingredients": [
+                "1 cup Wheat flour",
+                "200g Potatoes",
+                "200g Carrots",
+                "2 tbsp Turnips",
+                "1/2 cup Meat or Milk"
+            ],
+            "steps": []
+        },
+        {
+            "id": "la-la4",
+            "stateID": "LA",
+            "name": "Chhurpi",
+            "imageName": "fork.knife",
+            "subtitle": "Himalayan dried cheese",
+            "history": "Made from yak milk, this intensely hard cheese is chewed over hours and keeps individuals warm in sub-zero temps.",
+            "ingredients": [
+                "1/2 cup Yak milk",
+                "2 tbsp Lemon juice/Vinegar (for curdling)",
+                "1 tsp Salt"
+            ],
+            "steps": []
+        },
+        {
+            "id": "la-la5",
+            "stateID": "LA",
+            "name": "Butter Tea",
+            "imageName": "fork.knife",
+            "subtitle": "Salted tea with butter",
+            "history": "An essential energy-giving beverage known as Gur Gur Chai, mixing salt, butter, and special tea leaves.",
+            "ingredients": [
+                "A handful of Tea leaves",
+                "2 tbsp Yak Butter",
+                "1 tsp Salt",
+                "1/2 cup Milk"
+            ],
+            "steps": []
+        },
+        {
+            "id": "ut-ut1",
+            "stateID": "UT",
+            "name": "Kafuli",
+            "imageName": "fork.knife",
+            "subtitle": "Spinach and fenugreek gravy",
+            "history": "Originating from the Garhwal region, this highly nutritious green curry is thickened with rice flour.",
+            "ingredients": [
+                "200g Spinach",
+                "A handful of Fenugreek leaves",
+                "1/2 cup Cream",
+                "1 cup Rice flour",
+                "1 tbsp paste of Garlic"
+            ],
+            "steps": []
+        },
+        {
+            "id": "ut-ut2",
+            "stateID": "UT",
+            "name": "Bhatt Ki Churkani",
+            "imageName": "fork.knife",
+            "subtitle": "Black soybean curry",
+            "history": "A classic Kumaoni dish made from regional black soybeans cooked in an iron cast pot for distinct flavor.",
+            "ingredients": [
+                "1 cup Black soybeans",
+                "1 cup Rice flour",
+                "1 tbsp paste of Garlic",
+                "1 tsp Coriander",
+                "2 tbsp Ghee"
+            ],
+            "steps": []
+        },
+        {
+            "id": "ut-ut3",
+            "stateID": "UT",
+            "name": "Aloo Ke Gutke",
+            "imageName": "fork.knife",
+            "subtitle": "Spicy dry potatoes",
+            "history": "A quintessential rustic dish of the Kumaon region utilizing local herbs and red chilies.",
+            "ingredients": [
+                "200g Potatoes",
+                "1 tsp Coriander powder",
+                "1 tsp Red chilies",
+                "A handful of Jakhya (local herb)",
+                "2 tbsp Mustard oil"
+            ],
+            "steps": []
+        },
+        {
+            "id": "ut-ut4",
+            "stateID": "UT",
+            "name": "Chainsoo",
+            "imageName": "fork.knife",
+            "subtitle": "Roasted black gram dal",
+            "history": "A high-protein dish traditionally eaten to keep warm, made by dry roasting whole black gram.",
+            "ingredients": [
+                "1 cup Black gram",
+                "1 tbsp paste of Garlic",
+                "1 tsp Cumin",
+                "1 tsp Garam masala",
+                "2 tbsp Asafoetida"
+            ],
+            "steps": []
+        },
+        {
+            "id": "ut-ut5",
+            "stateID": "UT",
+            "name": "Bal Mithai",
+            "imageName": "fork.knife",
+            "subtitle": "Brown chocolate-like fudge",
+            "history": "A signature sweet of Almora, consisting of roasted khoa coated with white sugar balls.",
+            "ingredients": [
+                "1/2 cup Khoa (Milk solids)",
+                "1 tsp Sugar",
+                "2 tbsp Ghee"
+            ],
+            "steps": []
+        },
+        {
+            "id": "up-up1",
+            "stateID": "UP",
+            "name": "Awadhi Biryani",
+            "imageName": "fork.knife",
+            "subtitle": "Fragrant meat and rice",
+            "history": "Stemming from the royal kitchens of the Nawabs of Awadh, this biryani features subtle spices and tender meat.",
+            "ingredients": [
+                "1 cup Basmati Rice",
+                "500g Mutton/Chicken",
+                "1 tsp Saffron",
+                "2 cups Kewra water",
+                "1/2 cup Yogurt"
+            ],
+            "steps": []
+        },
+        {
+            "id": "up-up2",
+            "stateID": "UP",
+            "name": "Galouti Kebab",
+            "imageName": "fork.knife",
+            "subtitle": "Melt-in-mouth kebabs",
+            "history": "Legend says these remarkably soft meat kebabs were invented for an aging Nawab who had lost his teeth.",
+            "ingredients": [
+                "2 tbsp Minced meat",
+                "a pinch of Raw papaya",
+                "1 tsp Garam masala",
+                "2 cups Rose water",
+                "2 tbsp Ghee"
+            ],
+            "steps": []
+        },
+        {
+            "id": "up-up3",
+            "stateID": "UP",
+            "name": "Baati Chokha",
+            "imageName": "fork.knife",
+            "subtitle": "Baked wheat balls with mash",
+            "history": "A rustic agrarian dish from Eastern UP, closely mimicking the flavors of the neighboring Bihari Litti Chokha.",
+            "ingredients": [
+                "1 cup Whole wheat flour",
+                "1 cup Sattu",
+                "200g Brinjal",
+                "2 large diced Tomatoes",
+                "2 tbsp Mustard oil"
+            ],
+            "steps": []
+        },
+        {
+            "id": "up-up4",
+            "stateID": "UP",
+            "name": "Tehri",
+            "imageName": "fork.knife",
+            "subtitle": "Mixed vegetable rice",
+            "history": "A comforting one-pot dish where rice and seasonal vegetables are cooked together with turmeric.",
+            "ingredients": [
+                "1 cup Rice",
+                "200g Potatoes",
+                "1 cup Peas",
+                "1 tsp Turmeric",
+                "1 tsp Cumin"
+            ],
+            "steps": []
+        },
+        {
+            "id": "up-up5",
+            "stateID": "UP",
+            "name": "Shahi Tukda",
+            "imageName": "fork.knife",
+            "subtitle": "Rich bread pudding",
+            "history": "A lavish dessert of fried bread soaked in saffron syrup and topped with thick, sweetened rabri.",
+            "ingredients": [
+                "1/2 cup Bread slices",
+                "1/2 cup Milk",
+                "1 tsp Sugar",
+                "1 tsp Saffron",
+                "1 tsp Cardamom"
+            ],
+            "steps": []
+        },
+        {
+            "id": "br-br1",
+            "stateID": "BR",
+            "name": "Litti Chokha",
+            "imageName": "fork.knife",
+            "subtitle": "Roasted wheat balls with mash",
+            "history": "The culinary pride of Bihar, historically carried by travelers due to its long shelf life.",
+            "ingredients": [
+                "1 cup Wheat flour",
+                "1 cup Sattu (roasted gram flour)",
+                "200g Brinjal",
+                "200g Potatoes",
+                "1 tbsp paste of Garlic"
+            ],
+            "steps": []
+        },
+        {
+            "id": "br-br2",
+            "stateID": "BR",
+            "name": "Sattu Paratha",
+            "imageName": "fork.knife",
+            "subtitle": "Stuffed flatbread",
+            "history": "A nutrient-dense morning meal stuffed with spiced, roasted gram flour.",
+            "ingredients": [
+                "1 cup Wheat flour",
+                "1 cup Sattu",
+                "1 tsp Pickle spices",
+                "2 medium chopped Onion",
+                "1 tsp Green chilies"
+            ],
+            "steps": []
+        },
+        {
+            "id": "br-br3",
+            "stateID": "BR",
+            "name": "Champaran Mutton",
+            "imageName": "fork.knife",
+            "subtitle": "Earthen pot mutton curry",
+            "history": "Also known as Ahuna mutton, deeply flavored by cooking very slowly inside sealed clay pots.",
+            "ingredients": [
+                "500g Mutton",
+                "1 tbsp paste of Whole garlic bulbs",
+                "2 tbsp Mustard oil",
+                "2 medium chopped Onions",
+                "1 tsp Red chilies"
+            ],
+            "steps": []
+        },
+        {
+            "id": "br-br4",
+            "stateID": "BR",
+            "name": "Malpua",
+            "imageName": "fork.knife",
+            "subtitle": "Sweet syrup pancakes",
+            "history": "A festive sweet deeply intertwined with the festival of Holi in the state.",
+            "ingredients": [
+                "1 cup All-purpose flour",
+                "1/2 cup Milk",
+                "1 tsp Sugar",
+                "1 tsp Cardamom",
+                "1 tsp Fennel seeds"
+            ],
+            "steps": []
+        },
+        {
+            "id": "br-br5",
+            "stateID": "BR",
+            "name": "Dal Pitha",
+            "imageName": "fork.knife",
+            "subtitle": "Lentil-stuffed rice dumplings",
+            "history": "A Bihari equivalent to momos, often steamed and served during the winter season.",
+            "ingredients": [
+                "1 cup Rice flour",
+                "1 cup Chana dal",
+                "1 tbsp paste of Garlic",
+                "1 tsp Green chili",
+                "1 tsp Cumin"
+            ],
+            "steps": []
+        },
+        {
+            "id": "jh-jh1",
+            "stateID": "JH",
+            "name": "Dhuska",
+            "imageName": "fork.knife",
+            "subtitle": "Deep fried rice/lentil bread",
+            "history": "A highly popular breakfast and festive savory pancake across Jharkhand's tribal heartlands.",
+            "ingredients": [
+                "1 cup Rice",
+                "1 cup Chana dal",
+                "1 cup Urad dal",
+                "1 tsp Green chilies",
+                "2 tbsp Oil for frying"
+            ],
+            "steps": []
+        },
+        {
+            "id": "jh-jh2",
+            "stateID": "JH",
+            "name": "Chilka Roti",
+            "imageName": "fork.knife",
+            "subtitle": "Rice and lentil crepe",
+            "history": "A soft, spongy evening snack typically enjoyed with meat curries or chana dal chutney.",
+            "ingredients": [
+                "1 cup Rice",
+                "1 cup Chana dal",
+                "1 tsp Turmeric",
+                "1 tsp Salt"
+            ],
+            "steps": []
+        },
+        {
+            "id": "jh-jh3",
+            "stateID": "JH",
+            "name": "Handia",
+            "imageName": "fork.knife",
+            "subtitle": "Traditional rice beer",
+            "history": "A culturally significant fermented rice beverage integral to indigenous ceremonies and gatherings.",
+            "ingredients": [
+                "1 cup Rice",
+                "A handful of Ranu tablets (herbal fermenter)",
+                "2 cups Water"
+            ],
+            "steps": []
+        },
+        {
+            "id": "jh-jh4",
+            "stateID": "JH",
+            "name": "Rugra",
+            "imageName": "fork.knife",
+            "subtitle": "Wild mushroom curry",
+            "history": "Rugra is a type of indigenous mushroom that grows naturally in forests during the monsoon season.",
+            "ingredients": [
+                "1 tsp Rugra mushrooms",
+                "2 medium chopped Onions",
+                "1 tbsp paste of Garlic",
+                "1 tsp Spices",
+                "2 tbsp Mustard oil"
+            ],
+            "steps": []
+        },
+        {
+            "id": "jh-jh5",
+            "stateID": "JH",
+            "name": "Pittha",
+            "imageName": "fork.knife",
+            "subtitle": "Stuffed steamed rice flour",
+            "history": "Similar to neighboring states, these dumplings are either sweet or savory, beloved through the winters.",
+            "ingredients": [
+                "1 cup Rice flour",
+                "1 cup Jaggery or Lentils",
+                "1 tsp Poppy seeds",
+                "1 tsp Cardamom"
+            ],
+            "steps": []
+        },
+        {
+            "id": "mp-mp1",
+            "stateID": "MP",
+            "name": "Poha",
+            "imageName": "fork.knife",
+            "subtitle": "Spiced flattened rice",
+            "history": "The iconic breakfast of Indore, lightly steamed and garnished with sev, peanuts, and pomegranate.",
+            "ingredients": [
+                "1 cup Flattened rice",
+                "2 medium chopped Onions",
+                "1 tsp Green chilies",
+                "2 tbsp Mustard seeds",
+                "200g Indori Sev"
+            ],
+            "steps": []
+        },
+        {
+            "id": "mp-mp2",
+            "stateID": "MP",
+            "name": "Bhutte Ka Kees",
+            "imageName": "fork.knife",
+            "subtitle": "Spicy grated corn",
+            "history": "A very popular street food in Malwa, made by grating fresh tender corn and cooking it with milk and spices.",
+            "ingredients": [
+                "1 tsp Grated sweet corn",
+                "1/2 cup Milk",
+                "1 tsp Green chilies",
+                "2 tbsp Mustard seeds",
+                "1 cup Lemon juice"
+            ],
+            "steps": []
+        },
+        {
+            "id": "mp-mp3",
+            "stateID": "MP",
+            "name": "Dal Bafla",
+            "imageName": "fork.knife",
+            "subtitle": "Corn and wheat bread with dal",
+            "history": "Similar to Dal Baati, these dough balls are first boiled and then roasted before being drowned in ghee.",
+            "ingredients": [
+                "1 cup Wheat flour",
+                "1 cup Maize flour",
+                "2 tbsp Ghee",
+                "1 cup Toor dal",
+                "1 tsp Coriander"
+            ],
+            "steps": []
+        },
+        {
+            "id": "mp-mp4",
+            "stateID": "MP",
+            "name": "Chakki Ki Shak",
+            "imageName": "fork.knife",
+            "subtitle": "Steamed wheat curry",
+            "history": "A unique dish where wheat dough is washed, steamed, and cooked in a spicy yogurt gravy.",
+            "ingredients": [
+                "1 cup Wheat dough",
+                "1/2 cup Yogurt",
+                "1 tsp Cloves",
+                "1 tsp Cumin",
+                "1 tsp Red chilies"
+            ],
+            "steps": []
+        },
+        {
+            "id": "mp-mp5",
+            "stateID": "MP",
+            "name": "Mawa Bati",
+            "imageName": "fork.knife",
+            "subtitle": "Rich milk fudge balls",
+            "history": "A heavily sweetened dessert from the heart of MP, resembling a larger, richer Gulab Jamun.",
+            "ingredients": [
+                "1 piece Mawa (khoa)",
+                "1 tsp Sugar",
+                "a pinch of Dry fruits",
+                "1 tsp Cardamom",
+                "2 tbsp Ghee"
+            ],
+            "steps": []
+        },
+        {
+            "id": "ct-ct1",
+            "stateID": "CT",
+            "name": "Chila",
+            "imageName": "fork.knife",
+            "subtitle": "Savory rice crepe",
+            "history": "A breakfast staple in Chhattisgarh, these crepes are thin, crispy, and made solely from rice batter.",
+            "ingredients": [
+                "1 cup Rice batter",
+                "1 tsp Salt",
+                "2 tbsp Oil"
+            ],
+            "steps": []
+        },
+        {
+            "id": "ct-ct2",
+            "stateID": "CT",
+            "name": "Muthia",
+            "imageName": "fork.knife",
+            "subtitle": "Steamed rice dumplings",
+            "history": "A highly nutritious snack of steamed rice dough seasoned with local herbs.",
+            "ingredients": [
+                "1 cup Rice flour",
+                "1 tsp Coriander",
+                "1 tsp Cumin",
+                "1 tbsp paste of Garlic",
+                "1 tsp Green chilies"
+            ],
+            "steps": []
+        },
+        {
+            "id": "ct-ct3",
+            "stateID": "CT",
+            "name": "Aamat",
+            "imageName": "fork.knife",
+            "subtitle": "Mixed vegetable sour soup",
+            "history": "Considered the Sambhar of Chhattisgarh, flavored with bamboo shoots and ginger.",
+            "ingredients": [
+                "200g Mixed vegetables",
+                "1 cup Bamboo shoots",
+                "1 tbsp paste of Ginger",
+                "1 tbsp paste of Garlic",
+                "2 tbsp Mustard oil"
+            ],
+            "steps": []
+        },
+        {
+            "id": "ct-ct4",
+            "stateID": "CT",
+            "name": "Bhajia",
+            "imageName": "fork.knife",
+            "subtitle": "Gram flour fritters",
+            "history": "A local monsoon favorite made from simple gram flour batter and locally available greens.",
+            "ingredients": [
+                "1 cup Gram flour",
+                "2 medium chopped Onions",
+                "200g Spinach",
+                "1 tsp Spices",
+                "2 tbsp Oil"
+            ],
+            "steps": []
+        },
+        {
+            "id": "ct-ct5",
+            "stateID": "CT",
+            "name": "Dehrori",
+            "imageName": "fork.knife",
+            "subtitle": "Stuffed sweet dumplings",
+            "history": "A traditional festive dessert of fried rice dumplings soaked in cardamom syrup.",
+            "ingredients": [
+                "1 cup Rice flour",
+                "1 piece Cashews",
+                "2 tbsp Almonds",
+                "1 tsp Sugar syrup",
+                "1 tsp Cardamom"
+            ],
+            "steps": []
+        },
+        {
+            "id": "rj-rj1",
+            "stateID": "RJ",
+            "name": "Dal Baati Churma",
+            "imageName": "fork.knife",
+            "subtitle": "Lentils, hard bread and sweet",
+            "history": "The state's signature dish, tracing back to the times of the Rajput warriors needing foods that lasted days.",
+            "ingredients": [
+                "1 cup Whole wheat flour",
+                "2 tbsp Ghee",
+                "1 cup Mixed lentils",
+                "1 tsp Jaggery (for Churma)",
+                "1 tsp Panchmel spices"
+            ],
+            "steps": []
+        },
+        {
+            "id": "rj-rj2",
+            "stateID": "RJ",
+            "name": "Laal Maas",
+            "imageName": "fork.knife",
+            "subtitle": "Fiery mutton curry",
+            "history": "A fiery Rajput meat curry historically made with wild game like boar or deer, famous for its intense red chili heat.",
+            "ingredients": [
+                "500g Mutton",
+                "1 tsp Mathania red chilies",
+                "1/2 cup Yogurt",
+                "1 tbsp paste of Garlic",
+                "2 tbsp Ghee"
+            ],
+            "steps": []
+        },
+        {
+            "id": "rj-rj3",
+            "stateID": "RJ",
+            "name": "Ker Sangri",
+            "imageName": "fork.knife",
+            "subtitle": "Desert berry and bean vegetable",
+            "history": "A lifeline in the arid Thar desert, these dried berries and beans are soaked and cooked with spices.",
+            "ingredients": [
+                "1 tsp Ker berries",
+                "1 cup Sangri beans",
+                "1 tsp Amchur",
+                "1/2 cup Yogurt",
+                "1 tsp Red chilies"
+            ],
+            "steps": []
+        },
+        {
+            "id": "rj-rj4",
+            "stateID": "RJ",
+            "name": "Gatte Ki Sabzi",
+            "imageName": "fork.knife",
+            "subtitle": "Dried caper curry",
+            "history": "A traditional dried curry made without fresh vegetables, reflecting the desert's scarcity.",
+            "ingredients": [
+                "1 cup Gram flour (for gatte)",
+                "1/2 cup Yogurt",
+                "1 tsp Coriander powder",
+                "1 tsp Fennel",
+                "2 tbsp Oil"
+            ],
+            "steps": []
+        },
+        {
+            "id": "rj-rj5",
+            "stateID": "RJ",
+            "name": "Ghevar",
+            "imageName": "fork.knife",
+            "subtitle": "Crispy sweet disc",
+            "history": "A honeycomb-like dessert made during the Teej festival, soaked in syrup and topped with rabri.",
+            "ingredients": [
+                "1 cup Maida (refined flour)",
+                "2 tbsp Ghee",
+                "2 cups Ice water",
+                "1 tsp Sugar syrup",
+                "2 units Rabri"
+            ],
+            "steps": []
+        },
+        {
+            "id": "gj-gj4",
+            "stateID": "GJ",
+            "name": "Undhiyu",
+            "imageName": "fork.knife",
+            "subtitle": "Mixed vegetable casserole",
+            "history": "A winter specialty traditionally cooked upside down in earthen pots underground.",
+            "ingredients": [
+                "200g Purple yam",
+                "2 units Surti papdi",
+                "200g Eggplant",
+                "1 cup Muthiyas (fenugreek dumplings)",
+                "1/2 cup grated Coconut"
+            ],
+            "steps": []
+        },
+        {
+            "id": "gj-gj5",
+            "stateID": "GJ",
+            "name": "Handvo",
+            "imageName": "fork.knife",
+            "subtitle": "Savory lentil cake",
+            "history": "A nutritious, fermented cake made from rice, lentils, and bottle gourd, baked to a crisp edge.",
+            "ingredients": [
+                "200g Bottle gourd",
+                "1 cup Rice",
+                "1 cup Chana Dal",
+                "1/2 cup Yogurt",
+                "1 tsp Sesame seeds"
+            ],
+            "steps": []
+        },
+        {
+            "id": "gj-gj6",
+            "stateID": "GJ",
+            "name": "Khaman",
+            "imageName": "fork.knife",
+            "subtitle": "Savory steamed sponge",
+            "history": "Distinct from Dhokla, Khaman is made entirely of gram flour (besan), giving it a softer, brighter yellow texture.",
+            "ingredients": [
+                "1 cup Gram flour",
+                "1 cup Lemon juice",
+                "1 tsp Green chilies",
+                "2 tbsp Mustard seeds",
+                "1/2 cup Eno/Baking soda"
+            ],
+            "steps": []
+        },
+        {
+            "id": "gj-gj7",
+            "stateID": "GJ",
+            "name": "Fafda",
+            "imageName": "fork.knife",
+            "subtitle": "Crispy sweet web-cake",
+            "history": "A crunchy festival treat famously paired with Jalebi during Dussehra.",
+            "ingredients": [
+                "1 cup Gram flour",
+                "1 tsp Carom seeds (Ajwain)",
+                "2 units Baking soda",
+                "2 tbsp Oil for deep frying"
+            ],
+            "steps": []
+        },
+        {
+            "id": "gj-gj8",
+            "stateID": "GJ",
+            "name": "Patra",
+            "imageName": "fork.knife",
+            "subtitle": "Stuffed Colocasia leaves",
+            "history": "Leaves smeared with a sweet, tangy, and spicy gram flour paste, rolled, steamed, and tempered.",
+            "ingredients": [
+                "A handful of Colocasia leaves",
+                "1 cup Gram flour",
+                "200g Tamarind",
+                "1 tsp Jaggery",
+                "1 tsp Sesame seeds"
+            ],
+            "steps": []
+        },
+        {
+            "id": "mh-mh1",
+            "stateID": "MH",
+            "name": "Vada Pav",
+            "imageName": "fork.knife",
+            "subtitle": "Potato fritter in bread",
+            "history": "The heartbeat of Mumbai, this humble dish started as a quick, cheap meal for mill workers.",
+            "ingredients": [
+                "200g Potatoes",
+                "1 cup Gram flour",
+                "2 units Pav (bread)",
+                "1 tbsp paste of Garlic chutney",
+                "1 tsp Green chilies"
+            ],
+            "steps": []
+        },
+        {
+            "id": "mh-mh2",
+            "stateID": "MH",
+            "name": "Misal Pav",
+            "imageName": "fork.knife",
+            "subtitle": "Spicy sprout curry with bread",
+            "history": "Known for its intensely spicy and flavorful 'tarri' (gravy), Misal is a fiery breakfast legend from Kolhapur and Pune.",
+            "ingredients": [
+                "1 cup Moth bean sprouts",
+                "2 medium chopped Onions",
+                "2 tbsp Farsan (namkeen)",
+                "1/2 cup Goda masala",
+                "2 units Pav"
+            ],
+            "steps": []
+        },
+        {
+            "id": "mh-mh3",
+            "stateID": "MH",
+            "name": "Puran Poli",
+            "imageName": "fork.knife",
+            "subtitle": "Sweet stuffed flatbread",
+            "history": "A festive Maharashtrian sweet bread stuffed with a fine paste of chana dal and jaggery.",
+            "ingredients": [
+                "1 cup Chana dal",
+                "1 tsp Jaggery",
+                "1 piece Nutmeg",
+                "1 cup Wheat flour",
+                "2 tbsp Ghee"
+            ],
+            "steps": []
+        },
+        {
+            "id": "mh-mh4",
+            "stateID": "MH",
+            "name": "Pav Bhaji",
+            "imageName": "fork.knife",
+            "subtitle": "Spiced mashed vegetables",
+            "history": "Originally a midnight meal for textile workers, this rich vegetable mash is slathered in butter.",
+            "ingredients": [
+                "200g Potatoes",
+                "200g Cauliflower",
+                "1 cup Peas",
+                "200g Pav bhaji masala",
+                "2 tbsp Butter"
+            ],
+            "steps": []
+        },
+        {
+            "id": "mh-mh5",
+            "stateID": "MH",
+            "name": "Modak",
+            "imageName": "fork.knife",
+            "subtitle": "Sweet steamed dumplings",
+            "history": "The favorite food of Lord Ganesha, made with a soft rice flour shell and sweet coconut filling.",
+            "ingredients": [
+                "1 cup Rice flour",
+                "1/2 cup grated Grated coconut",
+                "1 tsp Jaggery",
+                "1 tsp Cardamom",
+                "2 tbsp Ghee"
+            ],
+            "steps": []
+        },
+        {
+            "id": "ga-ga1",
+            "stateID": "GA",
+            "name": "Goan Fish Curry",
+            "imageName": "fork.knife",
+            "subtitle": "Coconut and chili fish stew",
+            "history": "A staple coastal curry blending Portuguese influences with the rich local coconuts and fiery spices.",
+            "ingredients": [
+                "500g Kingfish or Pomfret",
+                "1/2 cup grated Coconut",
+                "200g Tamarind",
+                "1 tsp Kashmiri chilies",
+                "1 tsp Coriander seeds"
+            ],
+            "steps": []
+        },
+        {
+            "id": "ga-ga2",
+            "stateID": "GA",
+            "name": "Chicken Cafreal",
+            "imageName": "fork.knife",
+            "subtitle": "Spicy thick chicken fry",
+            "history": "Introduced by African soldiers serving under the Portuguese, it's famous for its vibrant green spice paste.",
+            "ingredients": [
+                "500g Chicken",
+                "1 tsp Coriander leaves",
+                "1 tsp Green chilies",
+                "1 tbsp paste of Ginger",
+                "1 tsp Cloves"
+            ],
+            "steps": []
+        },
+        {
+            "id": "ga-ga3",
+            "stateID": "GA",
+            "name": "Pork Vindaloo",
+            "imageName": "fork.knife",
+            "subtitle": "Tangy and spicy pork",
+            "history": "Based on the Portuguese 'Carne de Vinha d'Alhos' (meat with wine and garlic), localized heavily over centuries.",
+            "ingredients": [
+                "500g Pork",
+                "1 tbsp paste of Garlic",
+                "2 tbsp Vinegar",
+                "1 tsp Red chilies",
+                "1 tsp Cumin"
+            ],
+            "steps": []
+        },
+        {
+            "id": "ga-ga4",
+            "stateID": "GA",
+            "name": "Bebinca",
+            "imageName": "fork.knife",
+            "subtitle": "Multi-layered sweet cake",
+            "history": "The queen of Goan desserts, this labor-intensive cake demands baking layer upon layer separately.",
+            "ingredients": [
+                "1 cup Flour",
+                "100g Egg yolks",
+                "1/2 cup Coconut milk",
+                "1 tsp Sugar",
+                "1 piece Nutmeg"
+            ],
+            "steps": []
+        },
+        {
+            "id": "ga-ga5",
+            "stateID": "GA",
+            "name": "Sannas",
+            "imageName": "fork.knife",
+            "subtitle": "Spongy steamed rice cakes",
+            "history": "Goa's answer to the Idli, fermented uniquely with fresh coconut toddy resulting in a sweet-sour tang.",
+            "ingredients": [
+                "1 cup Rice",
+                "1/2 cup grated Coconut",
+                "2 units Toddy (palm wine)",
+                "1 tsp Salt",
+                "1 tsp Sugar"
+            ],
+            "steps": []
+        },
+        {
+            "id": "dd-dd1",
+            "stateID": "DD",
+            "name": "Jetty Roll",
+            "imageName": "fork.knife",
+            "subtitle": "Seafood pastry roll",
+            "history": "A local fusion street food popularized along the coastlines, wrapping savory fish in a soft flatbread.",
+            "ingredients": [
+                "1 cup Flour",
+                "500g Minced fish",
+                "2 medium chopped Onions",
+                "1 tsp Spices",
+                "1 piece Egg"
+            ],
+            "steps": []
+        },
+        {
+            "id": "dd-dd2",
+            "stateID": "DD",
+            "name": "Coiled Fish",
+            "imageName": "fork.knife",
+            "subtitle": "Spiced stuffed fish",
+            "history": "Fresh catches from the Arabian sea are slit, stuffed, and coiled in a distinctive local fashion.",
+            "ingredients": [
+                "500g Local fish",
+                "1/2 cup grated Coconut paste",
+                "1 tsp Chilies",
+                "200g Tamarind",
+                "1 tsp Salt"
+            ],
+            "steps": []
+        },
+        {
+            "id": "dd-dd3",
+            "stateID": "DD",
+            "name": "Parsi Kheema",
+            "imageName": "fork.knife",
+            "subtitle": "Spiced minced meat",
+            "history": "A vibrant dish reflecting the long historical Parsi settlements along the western coastal territory.",
+            "ingredients": [
+                "500g Minced mutton",
+                "1 cup Peas",
+                "2 large diced Tomatoes",
+                "1 tbsp paste of Ginger-garlic paste",
+                "1 tsp Garam masala"
+            ],
+            "steps": []
+        },
+        {
+            "id": "dd-dd4",
+            "stateID": "DD",
+            "name": "Chicken Bullet",
+            "imageName": "fork.knife",
+            "subtitle": "Spicy chicken bites",
+            "history": "Bite-sized, intensely spiced chicken appetizers commonly found in local taverns.",
+            "ingredients": [
+                "500g Chicken chunks",
+                "1 tsp Green chilies",
+                "1/2 cup Soy sauce",
+                "1 tbsp paste of Garlic",
+                "1 cup Cornflour"
+            ],
+            "steps": []
+        },
+        {
+            "id": "dd-dd5",
+            "stateID": "DD",
+            "name": "Sweet Potato Halwa",
+            "imageName": "fork.knife",
+            "subtitle": "Tuber dessert",
+            "history": "A simple but deeply comforting localized coastal sweet made from grated purple sweet potatoes.",
+            "ingredients": [
+                "200g Sweet potatoes",
+                "1/2 cup Milk",
+                "1 tsp Sugar",
+                "1 tsp Cardamom",
+                "1 piece Cashews"
+            ],
+            "steps": []
+        },
+        {
+            "id": "dn-dn1",
+            "stateID": "DN",
+            "name": "Ubadiyu",
+            "imageName": "fork.knife",
+            "subtitle": "Tribal vegetable roast",
+            "history": "A tribal harvest dish where wild beans and tubers are slow-roasted in earthen pots covered in fragrant herbs.",
+            "ingredients": [
+                "1 cup Wild beans",
+                "200g Purple yam",
+                "200g Sweet potatoes",
+                "A handful of Herbal leaves",
+                "1 tbsp paste of Green garlic"
+            ],
+            "steps": []
+        },
+        {
+            "id": "dn-dn2",
+            "stateID": "DN",
+            "name": "Bamboo Shoot Curry",
+            "imageName": "fork.knife",
+            "subtitle": "Forest bamboo stew",
+            "history": "The indigenous tribes of the region rely heavily on fresh monsoon bamboo shoots for their dense, smoky flavors.",
+            "ingredients": [
+                "1 cup Bamboo shoots",
+                "2 tbsp Mustard paste",
+                "1 tsp Chilies",
+                "1 tsp Turmeric",
+                "2 tbsp Oil"
+            ],
+            "steps": []
+        },
+        {
+            "id": "dn-dn3",
+            "stateID": "DN",
+            "name": "Paal",
+            "imageName": "fork.knife",
+            "subtitle": "Leaf-wrapped fish",
+            "history": "Fresh river fish coated in thick indigenous spices, wrapped tightly in leaves and steamed over embers.",
+            "ingredients": [
+                "500g River fish",
+                "1 tsp Turmeric",
+                "1 tsp Green chilies",
+                "1 tsp Coriander",
+                "A handful of Banana leaves"
+            ],
+            "steps": []
+        },
+        {
+            "id": "dn-dn4",
+            "stateID": "DN",
+            "name": "Kadhi",
+            "imageName": "fork.knife",
+            "subtitle": "Gram flour and yogurt soup",
+            "history": "A thin, tangy, comforting soup heavily influenced by the neighboring Gujarati traditions.",
+            "ingredients": [
+                "1/2 cup Yogurt",
+                "1 cup Gram flour",
+                "A handful of Curry leaves",
+                "2 tbsp Mustard seeds",
+                "1 cup Fenugreek"
+            ],
+            "steps": []
+        },
+        {
+            "id": "dn-dn5",
+            "stateID": "DN",
+            "name": "Doodh Peda",
+            "imageName": "fork.knife",
+            "subtitle": "Cardamom milk sweets",
+            "history": "A very common ceremonial offering at local festivals, consisting of dense, sweetened milk solids.",
+            "ingredients": [
+                "1/2 cup Milk",
+                "1 tsp Sugar",
+                "1 tsp Cardamom powder",
+                "a pinch of Pistachios"
+            ],
+            "steps": []
+        },
+        {
+            "id": "ap-ap1",
+            "stateID": "AP",
+            "name": "Guthi Vankaya Kura",
+            "imageName": "fork.knife",
+            "subtitle": "Stuffed eggplant curry",
+            "history": "A classic Andhra delicacy heavily layered with roasted peanuts, coconut, and fierce chilies.",
+            "ingredients": [
+                "200g Small eggplants",
+                "a pinch of Peanuts",
+                "1/2 cup grated Coconut",
+                "200g Tamarind",
+                "1 tsp Chili powder"
+            ],
+            "steps": []
+        },
+        {
+            "id": "ap-ap2",
+            "stateID": "AP",
+            "name": "Pesarattu",
+            "imageName": "fork.knife",
+            "subtitle": "Green gram crepe",
+            "history": "A popular breakfast often served with Upma (called MLA Pesarattu), boasting high protein and quick preparation.",
+            "ingredients": [
+                "1 cup Whole green gram",
+                "1 tbsp paste of Ginger",
+                "1 tsp Green chilies",
+                "2 medium chopped Onion",
+                "1 tsp Cumin"
+            ],
+            "steps": []
+        },
+        {
+            "id": "ap-ap3",
+            "stateID": "AP",
+            "name": "Gongura Pachadi",
+            "imageName": "fork.knife",
+            "subtitle": "Roselle leaf pickle",
+            "history": "The pride of Andhra cuisine, this tangy and intensely spicy pickle is mixed with hot rice and ghee.",
+            "ingredients": [
+                "A handful of Gongura leaves",
+                "1 tsp Red chilies",
+                "2 tbsp Mustard seeds",
+                "1 tbsp paste of Garlic",
+                "2 tbsp Oil"
+            ],
+            "steps": []
+        },
+        {
+            "id": "ap-ap4",
+            "stateID": "AP",
+            "name": "Andhra Chicken Curry",
+            "imageName": "fork.knife",
+            "subtitle": "Fiery chicken stew",
+            "history": "Also called Kodi Kura, known nationwide for its blazing heat utilizing Guntur red chilies.",
+            "ingredients": [
+                "500g Chicken",
+                "2 medium chopped Onions",
+                "1 tsp Guntur chilies",
+                "1 tsp Poppy seeds",
+                "1 tsp Coriander"
+            ],
+            "steps": []
+        },
+        {
+            "id": "ap-ap5",
+            "stateID": "AP",
+            "name": "Pootharekulu",
+            "imageName": "fork.knife",
+            "subtitle": "Paper-sweet wraps",
+            "history": "A highly specialized sweet from Atreyapuram made of paper-thin starch layers wrapped around jaggery.",
+            "ingredients": [
+                "1 cup Rice starch",
+                "2 tbsp Ghee",
+                "1 tsp Jaggery or Sugar",
+                "1 tsp Cardamom"
+            ],
+            "steps": []
+        },
+        {
+            "id": "tg-tg1",
+            "stateID": "TG",
+            "name": "Hyderabadi Haleem",
+            "imageName": "fork.knife",
+            "subtitle": "Meat and lentil porridge",
+            "history": "A GI-tagged dish famously consumed during Ramadan, slow-cooked for 12 hours in large cauldrons.",
+            "ingredients": [
+                "a pinch of Wheat",
+                "500g Mutton",
+                "1 cup Lentils",
+                "2 tbsp Ghee",
+                "2 cups Rose water"
+            ],
+            "steps": []
+        },
+        {
+            "id": "tg-tg2",
+            "stateID": "TG",
+            "name": "Sarva Pindi",
+            "imageName": "fork.knife",
+            "subtitle": "Spicy rice flour pancake",
+            "history": "A traditional Telangana snack typically cooked in a deep pan with a hole in the center to allow oil seeping.",
+            "ingredients": [
+                "1 cup Rice flour",
+                "1 cup Chana dal",
+                "a pinch of Peanuts",
+                "A handful of Curry leaves",
+                "1 tsp Sesame seeds"
+            ],
+            "steps": []
+        },
+        {
+            "id": "tg-tg3",
+            "stateID": "TG",
+            "name": "Gongura Mamsam",
+            "imageName": "fork.knife",
+            "subtitle": "Mutton with Roselle leaves",
+            "history": "A deeply rural and intensely flavored dish that combines tender meat with the sourness of gongura.",
+            "ingredients": [
+                "500g Mutton",
+                "A handful of Gongura leaves",
+                "1 tbsp paste of Garlic",
+                "1 tsp Red chilies",
+                "1 tsp Turmeric"
+            ],
+            "steps": []
+        },
+        {
+            "id": "tg-tg4",
+            "stateID": "TG",
+            "name": "Sakinalu",
+            "imageName": "fork.knife",
+            "subtitle": "Concentric rice circles",
+            "history": "A deeply traditional concentric ring-shaped snack universally made during Makar Sankranti.",
+            "ingredients": [
+                "1 cup Rice flour",
+                "1 tsp Sesame seeds",
+                "1 tsp Carom seeds (Ajwain)",
+                "1 tsp Salt",
+                "2 tbsp Oil"
+            ],
+            "steps": []
+        },
+        {
+            "id": "tg-tg5",
+            "stateID": "TG",
+            "name": "Double Ka Meetha",
+            "imageName": "fork.knife",
+            "subtitle": "Bread pudding dessert",
+            "history": "A regal dessert of nawabi heritage akin to Shahi Tukda, consisting of fried bread soaked in thickened milk.",
+            "ingredients": [
+                "2 tbsp Bread",
+                "1/2 cup Milk",
+                "1 tsp Sugar syrup",
+                "1 tsp Saffron",
+                "2 tbsp Almonds"
+            ],
+            "steps": []
+        },
+        {
+            "id": "ka-ka1",
+            "stateID": "KA",
+            "name": "Bisi Bele Bath",
+            "imageName": "fork.knife",
+            "subtitle": "Hot lentil rice",
+            "history": "Originating in the Mysore Palace, it translates to 'hot lentil rice' and comprises over 30 ingredients.",
+            "ingredients": [
+                "1 cup Rice",
+                "1 cup Toor Dal",
+                "200g Tamarind",
+                "1 piece Nutmeg",
+                "200g Vegetables"
+            ],
+            "steps": []
+        },
+        {
+            "id": "ka-ka2",
+            "stateID": "KA",
+            "name": "Neer Dosa",
+            "imageName": "fork.knife",
+            "subtitle": "Watery rice crepe",
+            "history": "Hailing from the Tuluva region of Mangalore, 'Neer' means water, reflecting the batter's thin consistency.",
+            "ingredients": [
+                "1 cup Rice",
+                "2 cups Water",
+                "1 tsp Salt",
+                "1/2 cup grated Coconut (optional)"
+            ],
+            "steps": []
+        },
+        {
+            "id": "ka-ka3",
+            "stateID": "KA",
+            "name": "Mysore Pak",
+            "imageName": "fork.knife",
+            "subtitle": "Soft gram flour fudge",
+            "history": "A royal sweet invented in the kitchens of the Mysore Palace by the chief chef Kakasura Madappa.",
+            "ingredients": [
+                "1 cup Besan (Gram flour)",
+                "2 tbsp Ghee",
+                "1 tsp Sugar"
+            ],
+            "steps": []
+        },
+        {
+            "id": "ka-ka4",
+            "stateID": "KA",
+            "name": "Mangalorean Fish Curry",
+            "imageName": "fork.knife",
+            "subtitle": "Coconut fish stew",
+            "history": "A staple of the coastal Karnataka region, relying heavily on coconut milk and Byadgi chilies.",
+            "ingredients": [
+                "500g Fish (Mackerel/Sardine)",
+                "1/2 cup grated Coconut",
+                "1 tsp Byadgi chilies",
+                "200g Tamarind",
+                "1 tsp Coriander seeds"
+            ],
+            "steps": []
+        },
+        {
+            "id": "ka-ka5",
+            "stateID": "KA",
+            "name": "Akki Roti",
+            "imageName": "fork.knife",
+            "subtitle": "Soft rice flatbread",
+            "history": "A very common breakfast across the state, mixed with grated coconut, dill leaves, and spices.",
+            "ingredients": [
+                "1 cup Rice flour",
+                "A handful of Dill leaves",
+                "1/2 cup grated Coconut",
+                "1 tsp Green chilies",
+                "1 tsp Cumin"
+            ],
+            "steps": []
+        },
+        {
+            "id": "kl-kl1",
+            "stateID": "KL",
+            "name": "Appam with Stew",
+            "imageName": "fork.knife",
+            "subtitle": "Lacy rice pancakes",
+            "history": "A quintessential Syrian Christian breakfast consisting of bowl-shaped thin pancakes fermented with toddy.",
+            "ingredients": [
+                "1 cup Raw rice",
+                "1/2 cup Coconut milk",
+                "1 cup Yeast/Toddy",
+                "1 tsp Sugar",
+                "1 tsp Salt"
+            ],
+            "steps": []
+        },
+        {
+            "id": "kl-kl2",
+            "stateID": "KL",
+            "name": "Kerala Beef Fry",
+            "imageName": "fork.knife",
+            "subtitle": "Spicy dry-roasted beef",
+            "history": "Also called 'Beef Ularthiyathu', widely beloved across the state, roasted deeply with coconut slices.",
+            "ingredients": [
+                "500g Beef",
+                "1/2 cup grated Coconut slices (Thenga Kothu)",
+                "a pinch of Pepper",
+                "1 tsp Fennel",
+                "A handful of Curry leaves"
+            ],
+            "steps": []
+        },
+        {
+            "id": "kl-kl3",
+            "stateID": "KL",
+            "name": "Puttu and Kadala",
+            "imageName": "fork.knife",
+            "subtitle": "Steamed rice logs with curry",
+            "history": "Steamed in bamboo or metal cylinders, this coarse rice flour dish is the default breakfast for millions.",
+            "ingredients": [
+                "1 cup Rice flour",
+                "1/2 cup grated Grated coconut",
+                "200g Black chickpeas",
+                "2 medium chopped Onions",
+                "1 tsp Garam masala"
+            ],
+            "steps": []
+        },
+        {
+            "id": "kl-kl4",
+            "stateID": "KL",
+            "name": "Karimeen Pollichathu",
+            "imageName": "fork.knife",
+            "subtitle": "Banana leaf wrapped fish",
+            "history": "A pearl spot fish coated in thick masala, wrapped in a banana leaf and pan-fried on a tawa.",
+            "ingredients": [
+                "500g Karimeen (Pearl Spot fish)",
+                "A handful of Banana leaves",
+                "100g Shallots",
+                "2 large diced Tomatoes",
+                "2 tbsp Coconut oil"
+            ],
+            "steps": []
+        },
+        {
+            "id": "kl-kl5",
+            "stateID": "KL",
+            "name": "Palada Payasam",
+            "imageName": "fork.knife",
+            "subtitle": "Milk and rice flake pudding",
+            "history": "A deeply sweet and rich dessert that is the centerpiece of the legendary Sadya (feast).",
+            "ingredients": [
+                "1 cup Rice flakes (Ada)",
+                "1/2 cup Milk",
+                "1 tsp Sugar",
+                "1 tsp Cardamom",
+                "1 piece Cashews"
+            ],
+            "steps": []
+        },
+        {
+            "id": "tn-tn4",
+            "stateID": "TN",
+            "name": "Chettinad Chicken",
+            "imageName": "fork.knife",
+            "subtitle": "Fiery pepper chicken",
+            "history": "One of the spiciest and most aromatic cuisines in India, characterized by freshly roasted spices.",
+            "ingredients": [
+                "500g Chicken",
+                "2 units Kalpasi (stone flower)",
+                "1 piece Star anise",
+                "1 tsp Fennel seeds",
+                "1 tsp Dry red chilies"
+            ],
+            "steps": []
+        },
+        {
+            "id": "tn-tn5",
+            "stateID": "TN",
+            "name": "Kuzhi Paniyaram",
+            "imageName": "fork.knife",
+            "subtitle": "Steamed rice batter balls",
+            "history": "Made from leftover idli batter, these are poured into a special mold pan and flipped until golden.",
+            "ingredients": [
+                "2 tbsp Idli batter",
+                "2 tbsp Mustard seeds",
+                "2 medium chopped Onions",
+                "A handful of Curry leaves",
+                "1 cup Chana dal"
+            ],
+            "steps": []
+        },
+        {
+            "id": "tn-tn6",
+            "stateID": "TN",
+            "name": "Pongal",
+            "imageName": "fork.knife",
+            "subtitle": "Tempered rice and lentils",
+            "history": "Equally a festival and a breakfast, cooked soft with heavy ghee, black pepper, and cashew nuts.",
+            "ingredients": [
+                "1 cup Raw rice",
+                "1 cup Moong dal",
+                "100g Black pepper",
+                "2 tbsp Ghee",
+                "1 piece Cashews"
+            ],
+            "steps": []
+        },
+        {
+            "id": "py-py1",
+            "stateID": "PY",
+            "name": "Crepes",
+            "imageName": "fork.knife",
+            "subtitle": "Thin stuffed pancakes",
+            "history": "A direct leftover of French colonization, locally adapted with both sweet and heavily spiced savory fillings.",
+            "ingredients": [
+                "1 cup Flour",
+                "1/2 cup Milk",
+                "1/2 cup Eggs",
+                "1 piece Local fillings",
+                "2 tbsp Butter"
+            ],
+            "steps": []
+        },
+        {
+            "id": "py-py2",
+            "stateID": "PY",
+            "name": "Meen Kuzhambu",
+            "imageName": "fork.knife",
+            "subtitle": "Tamarind fish curry",
+            "history": "A deep red local fish curry heavily influenced by neighboring Tamil Nadu but with subtle Creole hints.",
+            "ingredients": [
+                "500g Fish",
+                "1 tsp Tamarind extract",
+                "2 large diced Tomatoes",
+                "A handful of Curry leaves",
+                "1 tsp Chili powder"
+            ],
+            "steps": []
+        },
+        {
+            "id": "py-py3",
+            "stateID": "PY",
+            "name": "Quiche",
+            "imageName": "fork.knife",
+            "subtitle": "Savory egg tart",
+            "history": "Found across the White Town cafes, blending traditional French baking with occasional local spices.",
+            "ingredients": [
+                "1 piece Pastry crust",
+                "1/2 cup Eggs",
+                "1/2 cup Cream",
+                "2 units Cheese",
+                "200g Vegetables/Bacon"
+            ],
+            "steps": []
+        },
+        {
+            "id": "py-py4",
+            "stateID": "PY",
+            "name": "Assad",
+            "imageName": "fork.knife",
+            "subtitle": "Pork/Chicken coconut curry",
+            "history": "An Anglo-Indian curry unique to Puducherry, flavored extensively with coconut milk and whole spices.",
+            "ingredients": [
+                "500g Pork/Chicken",
+                "1/2 cup Coconut milk",
+                "1 tsp Cloves",
+                "1/2 cup Cinnamon",
+                "1 tsp Turmeric"
+            ],
+            "steps": []
+        },
+        {
+            "id": "py-py5",
+            "stateID": "PY",
+            "name": "Soya Dosa",
+            "imageName": "fork.knife",
+            "subtitle": "Soybean crepe",
+            "history": "A local modern adaptation of the Tamil Dosa, popular among health-conscious coastal residents.",
+            "ingredients": [
+                "1 cup Soybeans",
+                "1 cup Rice",
+                "1 cup Urad dal",
+                "1 tsp Salt",
+                "2 tbsp Oil"
+            ],
+            "steps": []
+        },
+        {
+            "id": "an-an1",
+            "stateID": "AN",
+            "name": "Fish Curry",
+            "imageName": "fork.knife",
+            "subtitle": "Island style fish broth",
+            "history": "A very common dish using the day's catch from the pristine waters, using mustard and coconut.",
+            "ingredients": [
+                "500g Local fish",
+                "2 tbsp Mustard paste",
+                "1/2 cup Coconut milk",
+                "1 tsp Green chilies",
+                "1 tsp Turmeric"
+            ],
+            "steps": []
+        },
+        {
+            "id": "an-an2",
+            "stateID": "AN",
+            "name": "Amritsari Kulcha",
+            "imageName": "fork.knife",
+            "subtitle": "Stuffed bread",
+            "history": "Brought heavily by settlers from the mainland, customized with whatever ingredients were grown locally.",
+            "ingredients": [
+                "1 cup Wheat flour",
+                "200g Potatoes",
+                "2 medium chopped Onions",
+                "1 tsp Coriander",
+                "1 tsp Spices"
+            ],
+            "steps": []
+        },
+        {
+            "id": "an-an3",
+            "stateID": "AN",
+            "name": "Chili Curry",
+            "imageName": "fork.knife",
+            "subtitle": "Hot tomato pepper curry",
+            "history": "A fiery dish reflecting the fusion of mainland settlers' tastes, heavily using localized chilies.",
+            "ingredients": [
+                "500g Chicken or Fish",
+                "1 tsp Local red chilies",
+                "2 large diced Tomatoes",
+                "2 medium chopped Onions",
+                "1 tbsp paste of Garlic"
+            ],
+            "steps": []
+        },
+        {
+            "id": "an-an4",
+            "stateID": "AN",
+            "name": "Coconut Prawn Curry",
+            "imageName": "fork.knife",
+            "subtitle": "Rich prawn stew",
+            "history": "Capitalizing on the dual abundance of coconuts and giant prawns, this is a smooth, rich curry.",
+            "ingredients": [
+                "500g Prawns",
+                "1/2 cup Coconut milk",
+                "A handful of Curry leaves",
+                "200g Tamarind",
+                "1 tbsp paste of Ginger"
+            ],
+            "steps": []
+        },
+        {
+            "id": "an-an5",
+            "stateID": "AN",
+            "name": "Grilled Lobsters",
+            "imageName": "fork.knife",
+            "subtitle": "Char-grilled seafood",
+            "history": "Served fresh on the coast with butter, garlic, and wild herbs.",
+            "ingredients": [
+                "a pinch of Lobsters",
+                "2 tbsp Garlic butter",
+                "a pinch of Parsley",
+                "2 units Lemon",
+                "a pinch of Pepper"
+            ],
+            "steps": []
+        },
+        {
+            "id": "ld-ld1",
+            "stateID": "LD",
+            "name": "Mus Kavaab",
+            "imageName": "fork.knife",
+            "subtitle": "Tuna fish curry",
+            "history": "A distinctively local dish heavily reliant on the primary catch of the islands: Tuna.",
+            "ingredients": [
+                "1 piece Tuna chunks",
+                "1/2 cup grated Coconut",
+                "1 tsp Coriander powder",
+                "1 tsp Chili powder",
+                "A handful of Curry leaves"
+            ],
+            "steps": []
+        },
+        {
+            "id": "ld-ld2",
+            "stateID": "LD",
+            "name": "Octopus Fry",
+            "imageName": "fork.knife",
+            "subtitle": "Crispy fried octopus",
+            "history": "A delicacy found natively in the reefs, cleaned and fried till crisp with bright spices.",
+            "ingredients": [
+                "2 tbsp Octopus",
+                "1 tsp Turmeric",
+                "1 tbsp paste of Garlic",
+                "1 tsp Chilies",
+                "2 tbsp Oil"
+            ],
+            "steps": []
+        },
+        {
+            "id": "ld-ld3",
+            "stateID": "LD",
+            "name": "Maas Podichathu",
+            "imageName": "fork.knife",
+            "subtitle": "Spiced dried tuna",
+            "history": "Since preservation is key on the islands, dried tuna is a staple shredded and tossed with coconut.",
+            "ingredients": [
+                "1 cup Dried Tuna (Maas)",
+                "1/2 cup grated Grated coconut",
+                "100g Shallots",
+                "1 tsp Green chilies",
+                "1 tbsp paste of Ginger"
+            ],
+            "steps": []
+        },
+        {
+            "id": "ld-ld4",
+            "stateID": "LD",
+            "name": "Batra",
+            "imageName": "fork.knife",
+            "subtitle": "Sweet rice dumplings",
+            "history": "A festive sweet made from rice and jaggery, shared during island celebrations.",
+            "ingredients": [
+                "1 cup Rice flour",
+                "1 tsp Jaggery",
+                "1/2 cup grated Coconut",
+                "1 tsp Cardamom"
+            ],
+            "steps": []
+        },
+        {
+            "id": "ld-ld5",
+            "stateID": "LD",
+            "name": "Kilanji",
+            "imageName": "fork.knife",
+            "subtitle": "Rice and egg crepe",
+            "history": "A thin, intricately textured crepe made of rice and eggs, served often with banana infused coconut milk.",
+            "ingredients": [
+                "1 cup Rice batter",
+                "1/2 cup Eggs",
+                "1/2 cup Coconut milk",
+                "1 cup Bananas",
+                "1 tsp Sugar"
+            ],
+            "steps": []
+        },
+        {
+            "id": "wb-wb4",
+            "stateID": "WB",
+            "name": "Shukto",
+            "imageName": "fork.knife",
+            "subtitle": "Bitter mixed vegetable",
+            "history": "A deeply traditional Bengali palate cleanser served as the first course of a meal to prepare the stomach.",
+            "ingredients": [
+                "200g Bitter Gourd",
+                "1 cup Raw Banana",
+                "200g Sweet Potato",
+                "1 cup Bori (lentil drops)",
+                "1 tsp Radhuni seed paste"
+            ],
+            "steps": []
+        },
+        {
+            "id": "wb-wb5",
+            "stateID": "WB",
+            "name": "Kosha Mangsho",
+            "imageName": "fork.knife",
+            "subtitle": "Spicy mutton curry",
+            "history": "An iconic slowly roasted mutton curry utilizing mustard oil and dark roasted spices from Kolkata's heritage cabins.",
+            "ingredients": [
+                "500g Mutton",
+                "2 tbsp Mustard oil",
+                "2 medium chopped Onions",
+                "1/2 cup Yogurt",
+                "1 tsp Garam Masala"
+            ],
+            "steps": []
+        },
+        {
+            "id": "wb-wb6",
+            "stateID": "WB",
+            "name": "Cholar Dal",
+            "imageName": "fork.knife",
+            "subtitle": "Sweet and savory lentil",
+            "history": "A highly auspicious lentil dish cooked frequently during Durga Puja, studded with fried coconut bits.",
+            "ingredients": [
+                "1 cup Chana dal",
+                "1/2 cup grated Coconut bits",
+                "200g Raisins",
+                "2 tbsp Ghee",
+                "1 tsp Cumin"
+            ],
+            "steps": []
+        },
+        {
+            "id": "or-or1",
+            "stateID": "OR",
+            "name": "Dalma",
+            "imageName": "fork.knife",
+            "subtitle": "Lentil and vegetable stew",
+            "history": "A highly nutritious staple dedicated to Lord Jagannath in Puri, cooked without any onion or garlic.",
+            "ingredients": [
+                "1 cup Toor dal",
+                "a pinch of Raw papaya",
+                "a pinch of Pumpkin",
+                "1/2 cup Panch phutana",
+                "1 tsp Roasted cumin powder"
+            ],
+            "steps": []
+        },
+        {
+            "id": "or-or2",
+            "stateID": "OR",
+            "name": "Chhena Poda",
+            "imageName": "fork.knife",
+            "subtitle": "Baked cottage cheese",
+            "history": "Literally translating to 'roasted cheese', an accidental invention that became Odisha's most famous dessert.",
+            "ingredients": [
+                "2 units Chhena (cottage cheese)",
+                "1 tsp Sugar",
+                "1/2 cup Semolina",
+                "1 tsp Cardamom",
+                "1 piece Cashews"
+            ],
+            "steps": []
+        },
+        {
+            "id": "or-or3",
+            "stateID": "OR",
+            "name": "Pakhala Bhata",
+            "imageName": "fork.knife",
+            "subtitle": "Fermented water rice",
+            "history": "The ultimate summer coolant in Odisha, where cooked rice is fermented over water and served with fried fish or potatoes.",
+            "ingredients": [
+                "1 cup Cooked rice",
+                "2 cups Water",
+                "1/2 cup Curd",
+                "2 tbsp Mustard seeds",
+                "A handful of Curry leaves"
+            ],
+            "steps": []
+        },
+        {
+            "id": "or-or4",
+            "stateID": "OR",
+            "name": "Macha Ghanta",
+            "imageName": "fork.knife",
+            "subtitle": "Fish head and vegetable curry",
+            "history": "A traditional coastal dish that ingeniously maximizes the catch by cooking fish heads with lentils and vegetables.",
+            "ingredients": [
+                "500g Fish head",
+                "1 cup Chana dal",
+                "200g Eggplant",
+                "200g Potato",
+                "1 tsp Garib spices"
+            ],
+            "steps": []
+        },
+        {
+            "id": "or-or5",
+            "stateID": "OR",
+            "name": "Kanika",
+            "imageName": "fork.knife",
+            "subtitle": "Sweet fragrant rice",
+            "history": "A royal sweet rice commonly served as prasad in temples, preceding the modern biryanis.",
+            "ingredients": [
+                "1 cup Rice",
+                "2 tbsp Ghee",
+                "1 tsp Sugar",
+                "1 tsp Cloves",
+                "1 piece Nutmeg"
+            ],
+            "steps": []
+        },
+        {
+            "id": "sk-sk1",
+            "stateID": "SK",
+            "name": "Gundruk",
+            "imageName": "fork.knife",
+            "subtitle": "Fermented leafy greens",
+            "history": "A Nepalese-origin dish vital to the survival of high altitude farmers during harsh winters.",
+            "ingredients": [
+                "2 tbsp Mustard/Radish leaves",
+                "2 cups Water (for fermentation)",
+                "2 medium chopped Onions",
+                "2 large diced Tomatoes"
+            ],
+            "steps": []
+        },
+        {
+            "id": "sk-sk2",
+            "stateID": "SK",
+            "name": "Kinema Curry",
+            "imageName": "fork.knife",
+            "subtitle": "Fermented soybean curry",
+            "history": "An intensely pungent and extremely protein-rich dish characteristic of the Limbu community in Sikkim.",
+            "ingredients": [
+                "1 cup Fermented soybeans",
+                "2 large diced Tomatoes",
+                "2 medium chopped Onions",
+                "1 tsp Red chilies",
+                "1 tsp Turmeric"
+            ],
+            "steps": []
+        },
+        {
+            "id": "sk-sk3",
+            "stateID": "SK",
+            "name": "Phagshapa",
+            "imageName": "fork.knife",
+            "subtitle": "Pork fat and radish stew",
+            "history": "A staple pork dish where the strip of fat is crucial, cooked down with pungent dry chilies and radishes.",
+            "ingredients": [
+                "500g Pork fat/meat",
+                "1/2 cup Radish",
+                "1 tsp Dry red chilies",
+                "1 tbsp paste of Ginger",
+                "1 tsp Salt"
+            ],
+            "steps": []
+        },
+        {
+            "id": "sk-sk4",
+            "stateID": "SK",
+            "name": "Sel Roti",
+            "imageName": "fork.knife",
+            "subtitle": "Sweet ring bread",
+            "history": "A traditional celebratory sweet bread made primarily during the Dashain and Tihar festivals.",
+            "ingredients": [
+                "1 cup Rice flour",
+                "1 tsp Sugar",
+                "1 tsp Cardamom",
+                "2 tbsp Ghee",
+                "2 tbsp Oil"
+            ],
+            "steps": []
+        },
+        {
+            "id": "sk-sk5",
+            "stateID": "SK",
+            "name": "Nettle Soup (Sisnoo)",
+            "imageName": "fork.knife",
+            "subtitle": "Stinging nettle broth",
+            "history": "A surprisingly delicious and medicinal rural dish harvested from wild stinging nettles.",
+            "ingredients": [
+                "A handful of Edible nettle leaves",
+                "1 tbsp paste of Garlic",
+                "2 tbsp Butter",
+                "1 tsp Salt",
+                "1 cup Thickening flour"
+            ],
+            "steps": []
+        },
+        {
+            "id": "as-as1",
+            "stateID": "AS",
+            "name": "Masor Tenga",
+            "imageName": "fork.knife",
+            "subtitle": "Light sour fish curry",
+            "history": "An iconic Assamese summer comfort, relying on Outenga (elephant apple) or tomatoes for a uniquely refreshing tang.",
+            "ingredients": [
+                "500g Rohu fish",
+                "2 large diced Elephant apple or Tomatoes",
+                "2 tbsp Mustard oil",
+                "1 cup Fenugreek",
+                "1 tsp Green chilies"
+            ],
+            "steps": []
+        },
+        {
+            "id": "as-as2",
+            "stateID": "AS",
+            "name": "Khar",
+            "imageName": "fork.knife",
+            "subtitle": "Alkaline vegetable dish",
+            "history": "An unusual culinary tradition utilizing an alkaline extract derived from sun-dried banana peels, aiding digestion.",
+            "ingredients": [
+                "a pinch of Raw papaya",
+                "1 cup Khar extract (banana peel ash)",
+                "2 tbsp Mustard oil",
+                "1 tbsp paste of Garlic"
+            ],
+            "steps": []
+        },
+        {
+            "id": "as-as3",
+            "stateID": "AS",
+            "name": "Pitha",
+            "imageName": "fork.knife",
+            "subtitle": "Stuffed rice cakes",
+            "history": "Essential for Bihu celebrations, these can be sweet (sesame and jaggery) or savory (pork).",
+            "ingredients": [
+                "1 cup Bora saul (sticky rice)",
+                "2 tbsp Black sesame",
+                "1 tsp Jaggery",
+                "2 cups Water"
+            ],
+            "steps": []
+        },
+        {
+            "id": "as-as4",
+            "stateID": "AS",
+            "name": "Aloo Pitika",
+            "imageName": "fork.knife",
+            "subtitle": "Pungent mashed potatoes",
+            "history": "A comfort side dish elevated powerfully by raw mustard oil, raw onions, and fiery green chilies.",
+            "ingredients": [
+                "200g Potatoes",
+                "2 tbsp Raw mustard oil",
+                "2 medium chopped Onions",
+                "1 tsp Green chilies",
+                "1 tsp Coriander"
+            ],
+            "steps": []
+        },
+        {
+            "id": "as-as5",
+            "stateID": "AS",
+            "name": "Duck with Bamboo Shoot",
+            "imageName": "fork.knife",
+            "subtitle": "Tribal meat stew",
+            "history": "A heavily consumed dish among indigenous groups, where the pungent bamboo shoot tenderizes the fatty duck.",
+            "ingredients": [
+                "1 cup Duck meat",
+                "a pinch of Fermented bamboo shoots",
+                "1 tbsp paste of Garlic",
+                "1 tsp Bhut Jolokia",
+                "100g Black pepper"
+            ],
+            "steps": []
+        },
+        {
+            "id": "ar-ar1",
+            "stateID": "AR",
+            "name": "Apong",
+            "imageName": "fork.knife",
+            "subtitle": "Traditional rice beer",
+            "history": "The vital social beverage of the state's tribes, varying from light brews to dark, ashy concoctions.",
+            "ingredients": [
+                "1 cup Rice/Millet",
+                "1 piece Local yeast (Ekur)",
+                "2 cups Water",
+                "2 tbsp Bamboo tubes"
+            ],
+            "steps": []
+        },
+        {
+            "id": "ar-ar2",
+            "stateID": "AR",
+            "name": "Pika Pila",
+            "imageName": "fork.knife",
+            "subtitle": "Bamboo shoot pickle",
+            "history": "A famous, intensely pungent pickle from the Apatani tribe combining bamboo shoot with pork fat.",
+            "ingredients": [
+                "500g Pork fat",
+                "1 cup Bamboo shoots",
+                "1 tsp King chilies",
+                "1 tsp Salt"
+            ],
+            "steps": []
+        },
+        {
+            "id": "ar-ar3",
+            "stateID": "AR",
+            "name": "Smoked Pork",
+            "imageName": "fork.knife",
+            "subtitle": "Wood-smoked pork stew",
+            "history": "Pork slabs are smoked over kitchen hearths for months before being cooked with regional greens.",
+            "ingredients": [
+                "500g Smoked pork",
+                "1 cup Lai patta (mustard greens)",
+                "1 tbsp paste of Ginger",
+                "1 tsp Chilies"
+            ],
+            "steps": []
+        },
+        {
+            "id": "ar-ar4",
+            "stateID": "AR",
+            "name": "Lukter",
+            "imageName": "fork.knife",
+            "subtitle": "Meat and chili paste",
+            "history": "A localized spicy condiment mixing cooked dry meat with fiery red chilies.",
+            "ingredients": [
+                "500g Beef/Pork",
+                "200g Bhut Jolokia (Ghost pepper)",
+                "2 cups Bamboo shoot water",
+                "1 tsp Salt"
+            ],
+            "steps": []
+        },
+        {
+            "id": "ar-ar5",
+            "stateID": "AR",
+            "name": "Pehak",
+            "imageName": "fork.knife",
+            "subtitle": "Fermented soya chutney",
+            "history": "A signature side dish made from fermented soya beans, delivering massive umami to plain rice.",
+            "ingredients": [
+                "1 cup Fermented soya beans",
+                "1 tsp Chilies",
+                "1 tsp Salt",
+                "2 cups Water"
+            ],
+            "steps": []
+        },
+        {
+            "id": "mn-mn1",
+            "stateID": "MN",
+            "name": "Eromba",
+            "imageName": "fork.knife",
+            "subtitle": "Mashed vegetable and fish",
+            "history": "A classic Meitei dish characterized by boiling and intensely mashing vegetables with fermented fish.",
+            "ingredients": [
+                "200g Potatoes/Bamboo shoots",
+                "500g Ngari (fermented fish)",
+                "1 tsp King chili",
+                "2 medium chopped Onion",
+                "2 units Chives"
+            ],
+            "steps": []
+        },
+        {
+            "id": "mn-mn2",
+            "stateID": "MN",
+            "name": "Singju",
+            "imageName": "fork.knife",
+            "subtitle": "Fermented fish and chili salad",
+            "history": "A violently spicy side salad acting as an appetizer in traditional Meitei feasts.",
+            "ingredients": [
+                "1 tsp Ngari",
+                "200g Lotus stem/Cabbage",
+                "1 tsp Chilies",
+                "A handful of Perilla leaves",
+                "1 cup Roasted gram flour"
+            ],
+            "steps": []
+        },
+        {
+            "id": "mn-mn3",
+            "stateID": "MN",
+            "name": "Kangshoi",
+            "imageName": "fork.knife",
+            "subtitle": "Boiled vegetable stew",
+            "history": "A healthy, oil-free soup utilizing seasonal vegetables and dried fish for flavor.",
+            "ingredients": [
+                "200g Seasonal veggies",
+                "500g Dried fish",
+                "1 tbsp paste of Garlic",
+                "1 tbsp paste of Ginger",
+                "A handful of Local herbs"
+            ],
+            "steps": []
+        },
+        {
+            "id": "mn-mn4",
+            "stateID": "MN",
+            "name": "Chak-Hao Kheer",
+            "imageName": "fork.knife",
+            "subtitle": "Black rice pudding",
+            "history": "A visually stunning purple dessert originating from the highly prized indigenous black sticky rice.",
+            "ingredients": [
+                "1 cup Chak-Hao (black rice)",
+                "1/2 cup Milk",
+                "1 tsp Sugar",
+                "1 tsp Cardamom",
+                "1 piece Cashews"
+            ],
+            "steps": []
+        },
+        {
+            "id": "mn-mn5",
+            "stateID": "MN",
+            "name": "Nga Thongba",
+            "imageName": "fork.knife",
+            "subtitle": "Classic fish curry",
+            "history": "A standard home-cooked fish curry often featuring small fresh river fish and subtle herbs.",
+            "ingredients": [
+                "500g River fish",
+                "2 tbsp Mustard oil",
+                "A handful of Maroi (local herb)",
+                "1 tsp Turmeric",
+                "1 tbsp paste of Garlic"
+            ],
+            "steps": []
+        },
+        {
+            "id": "ml-ml1",
+            "stateID": "ML",
+            "name": "Jadoh",
+            "imageName": "fork.knife",
+            "subtitle": "Pork and rice",
+            "history": "The most famous Khasi dish, historically cooked with pig blood, now commonly cooked with pork stock and subtle spices.",
+            "ingredients": [
+                "1 cup Short grain rice",
+                "500g Pork meat/fat",
+                "100g Black pepper",
+                "2 medium chopped Onions",
+                "1 tsp Turmeric"
+            ],
+            "steps": []
+        },
+        {
+            "id": "ml-ml2",
+            "stateID": "ML",
+            "name": "Dohneiiong",
+            "imageName": "fork.knife",
+            "subtitle": "Pork with black sesame",
+            "history": "A visually striking dark pork dish cooked heavily with roasted ground black sesame seeds.",
+            "ingredients": [
+                "500g Pork",
+                "1 tsp Black sesame seeds",
+                "2 medium chopped Onions",
+                "1 tbsp paste of Garlic",
+                "1 tbsp paste of Ginger"
+            ],
+            "steps": []
+        },
+        {
+            "id": "ml-ml3",
+            "stateID": "ML",
+            "name": "Nakham Bitchi",
+            "imageName": "fork.knife",
+            "subtitle": "Dry fish soup",
+            "history": "A Garo tribe specialty; a thick, pungent soup made from sun-dried fish acting as a palate cleanser.",
+            "ingredients": [
+                "500g Dry fish (Nakham)",
+                "1 tsp Chilies",
+                "2 cups Bitchi (bamboo ash water)",
+                "1 tbsp paste of Garlic"
+            ],
+            "steps": []
+        },
+        {
+            "id": "ml-ml4",
+            "stateID": "ML",
+            "name": "Pumaloi",
+            "imageName": "fork.knife",
+            "subtitle": "Steamed powdered rice",
+            "history": "A unique steamed rice cake cooked in a special earthen pot called 'Khiew Ranei' during festivals.",
+            "ingredients": [
+                "1 cup Powdered rice",
+                "2 cups Water",
+                "1 tsp Salt",
+                "1/2 cup grated Grated coconut"
+            ],
+            "steps": []
+        },
+        {
+            "id": "ml-ml5",
+            "stateID": "ML",
+            "name": "Tungrymbai",
+            "imageName": "fork.knife",
+            "subtitle": "Fermented soy bean paste",
+            "history": "A sticky, odorous, and highly umami paste frequently consumed during the harsh monsoon months.",
+            "ingredients": [
+                "1 cup Fermented soya beans",
+                "500g Pork fat",
+                "1 tbsp paste of Garlic",
+                "2 tbsp Black sesame",
+                "1 tsp Chilies"
+            ],
+            "steps": []
+        },
+        {
+            "id": "mz-mz1",
+            "stateID": "MZ",
+            "name": "Bai",
+            "imageName": "fork.knife",
+            "subtitle": "Mixed vegetable stew",
+            "history": "An extremely simple, oil-free Mizo dish relying heavily on local greens and a fermented pork or soy base.",
+            "ingredients": [
+                "500g Pork sauce/Fermented soy",
+                "200g Spinach",
+                "1 cup String beans",
+                "200g Cauliflower",
+                "1 tsp Chilies"
+            ],
+            "steps": []
+        },
+        {
+            "id": "mz-mz2",
+            "stateID": "MZ",
+            "name": "Vawksa Rep",
+            "imageName": "fork.knife",
+            "subtitle": "Smoked pork with herbs",
+            "history": "Smoked pork pieces stir-fried with mustard leaves, providing a balance of smokiness and bitter herbs.",
+            "ingredients": [
+                "500g Smoked pork",
+                "2 tbsp Mustard leaves",
+                "1 tsp Chilies",
+                "1 tbsp paste of Local garlic",
+                "1 tsp Salt"
+            ],
+            "steps": []
+        },
+        {
+            "id": "mz-mz3",
+            "stateID": "MZ",
+            "name": "Koat Pitha",
+            "imageName": "fork.knife",
+            "subtitle": "Fried banana fritters",
+            "history": "A sweet, deep-fried fritter blending rice flour and ripe bananas, often shared during communal gatherings.",
+            "ingredients": [
+                "1 cup Rice flour",
+                "2 tbsp Ripe bananas",
+                "1 tsp Jaggery",
+                "2 tbsp Oil"
+            ],
+            "steps": []
+        },
+        {
+            "id": "mz-mz4",
+            "stateID": "MZ",
+            "name": "Sanpiau",
+            "imageName": "fork.knife",
+            "subtitle": "Rice porridge",
+            "history": "A deeply comforting rice gruel often served with coriander and spicy sauce as an evening snack.",
+            "ingredients": [
+                "1 cup Rice",
+                "2 cups Meat broth",
+                "1 tsp Coriander",
+                "2 medium chopped Onion",
+                "1 tsp Chili paste"
+            ],
+            "steps": []
+        },
+        {
+            "id": "mz-mz5",
+            "stateID": "MZ",
+            "name": "Misa Mach Poora",
+            "imageName": "fork.knife",
+            "subtitle": "Grilled shrimp in leaves",
+            "history": "Shrimp wrapped tightly in regional leaves and grilled slowly over charcoal.",
+            "ingredients": [
+                "200g Shrimp",
+                "2 tbsp Mustard oil",
+                "1 tsp Green chilies",
+                "1 cup Lemon juice",
+                "A handful of Banana leaves"
+            ],
+            "steps": []
+        },
+        {
+            "id": "nl-nl1",
+            "stateID": "NL",
+            "name": "Smoked Pork with Bamboo Shoot",
+            "imageName": "fork.knife",
+            "subtitle": "Signature Naga pork",
+            "history": "The cornerstone of Naga cuisine, combining the deep umami of smoked meat with pungent fermented bamboo.",
+            "ingredients": [
+                "500g Smoked pork",
+                "a pinch of Fermented bamboo shoots",
+                "1 tsp Bhut Jolokia",
+                "1 tbsp paste of Garlic",
+                "1 tbsp paste of Ginger"
+            ],
+            "steps": []
+        },
+        {
+            "id": "nl-nl2",
+            "stateID": "NL",
+            "name": "Galho",
+            "imageName": "fork.knife",
+            "subtitle": "Vegetarian soup",
+            "history": "A soupy concoction of rice, vegetables, and regional leaves, sometimes enhanced with smoked meat cuts.",
+            "ingredients": [
+                "1 cup Rice",
+                "A handful of Green leafy vegetables",
+                "1 tbsp paste of Garlic",
+                "1 tsp Salt",
+                "2 cups Water"
+            ],
+            "steps": []
+        },
+        {
+            "id": "nl-nl3",
+            "stateID": "NL",
+            "name": "Awushi",
+            "imageName": "fork.knife",
+            "subtitle": "Pork slow-roast",
+            "history": "Traditional slow-roasted pork served extensively during the Hornbill Festival.",
+            "ingredients": [
+                "500g Pork",
+                "a pinch of Axone (fermented soya)",
+                "1 tsp Naga chilies",
+                "1 tsp Salt"
+            ],
+            "steps": []
+        },
+        {
+            "id": "nl-nl4",
+            "stateID": "NL",
+            "name": "Hinkejvu",
+            "imageName": "fork.knife",
+            "subtitle": "Colocasia and cabbage brown stew",
+            "history": "An everyday staple boiling colocasia roots, cabbage, and mustard leaves into a healthy mash.",
+            "ingredients": [
+                "2 units Colocasia roots",
+                "200g Cabbage",
+                "2 tbsp Mustard leaves",
+                "1 cup French beans",
+                "1 tsp Salt"
+            ],
+            "steps": []
+        },
+        {
+            "id": "nl-nl5",
+            "stateID": "NL",
+            "name": "Zutho",
+            "imageName": "fork.knife",
+            "subtitle": "Frothy rice beer",
+            "history": "The indigenous frothy rice beer of the Angami Nagas, drunk out of large bamboo cups.",
+            "ingredients": [
+                "1 cup Sprouted rice",
+                "2 cups Water",
+                "200g Local fermenting agents"
+            ],
+            "steps": []
+        },
+        {
+            "id": "tr-tr1",
+            "stateID": "TR",
+            "name": "Mui Borok",
+            "imageName": "fork.knife",
+            "subtitle": "Traditional Tripuri feast",
+            "history": "A general term for Tripuri cuisine, highly reliant on Berma (fermented fish) for its underlying flavor.",
+            "ingredients": [
+                "500g Berma (Fermented fish)",
+                "200g Vegetables",
+                "1 cup Bamboo shoots",
+                "1 tbsp paste of Garlic",
+                "1 tsp Chilies"
+            ],
+            "steps": []
+        },
+        {
+            "id": "tr-tr2",
+            "stateID": "TR",
+            "name": "Kosoi Bwti",
+            "imageName": "fork.knife",
+            "subtitle": "Beans and garlic crush",
+            "history": "A semi-dry preparation of French beans or long beans spiked intensely with raw garlic and green chilies.",
+            "ingredients": [
+                "1 cup French beans",
+                "1 tbsp paste of Garlic",
+                "1 tsp Green chilies",
+                "1 tsp Salt",
+                "1 tsp Turmeric"
+            ],
+            "steps": []
+        },
+        {
+            "id": "tr-tr3",
+            "stateID": "TR",
+            "name": "Awndru",
+            "imageName": "fork.knife",
+            "subtitle": "Rice flour soup",
+            "history": "A comforting soupy dish thickened naturally with rice flour, often featuring fresh water fish.",
+            "ingredients": [
+                "1 cup Rice flour",
+                "500g Fish",
+                "2 tbsp Berma",
+                "A handful of Basil leaves",
+                "1 tsp Chilies"
+            ],
+            "steps": []
+        },
+        {
+            "id": "tr-tr4",
+            "stateID": "TR",
+            "name": "Wahan Mosdeng",
+            "imageName": "fork.knife",
+            "subtitle": "Pork salad",
+            "history": "A traditional pork salad using roasted pork chunks forcefully mixed with raw onions and coriander.",
+            "ingredients": [
+                "500g Roasted pork",
+                "2 medium chopped Onions",
+                "1 tsp Coriander",
+                "1 tsp Green chilies",
+                "1 tbsp paste of Ginger"
+            ],
+            "steps": []
+        },
+        {
+            "id": "tr-tr5",
+            "stateID": "TR",
+            "name": "Bhangui",
+            "imageName": "fork.knife",
+            "subtitle": "Sun-dried rice in special leaves",
+            "history": "Sticky rice packed into intricate cones of Lairu leaves, boiled gently over an open fire.",
+            "ingredients": [
+                "1 cup Sticky rice",
+                "A handful of Lairu leaves",
+                "2 tbsp Ghee",
+                "1 tsp Salt",
+                "2 cups Water"
+            ],
+            "steps": []
+        },
+        {
+            "id": "dl-dl1",
+            "stateID": "DL",
+            "name": "Butter Chicken",
+            "imageName": "fork.knife",
+            "subtitle": "Creamy tomato chicken",
+            "history": "Invented in the kitchens of Moti Mahal in the 1950s by mixing leftover tandoori chicken with a rich tomato-butter gravy.",
+            "ingredients": [
+                "500g Tandoori chicken",
+                "2 large diced Tomato puree",
+                "2 tbsp Butter",
+                "1/2 cup Cream",
+                "200g Kasuri Methi"
+            ],
+            "steps": []
+        },
+        {
+            "id": "dl-dl2",
+            "stateID": "DL",
+            "name": "Chole Bhature",
+            "imageName": "fork.knife",
+            "subtitle": "Spicy chickpeas with fried bread",
+            "history": "The ultimate Delhi street food breakfast, combining spicy, dark chickpeas with fluffy, deep-fried bread.",
+            "ingredients": [
+                "100g Chickpeas",
+                "1 cup Maida (for bread)",
+                "A handful of Tea leaves (for color)",
+                "1 tsp Amchur",
+                "1 tsp Pomegranate seeds"
+            ],
+            "steps": []
+        },
+        {
+            "id": "dl-dl3",
+            "stateID": "DL",
+            "name": "Nihari",
+            "imageName": "fork.knife",
+            "subtitle": "Slow-cooked meat stew",
+            "history": "A royal Mughal breakfast dish of slow-cooked meat, originally eaten by nawabs after morning prayers in Old Delhi.",
+            "ingredients": [
+                "500g Mutton/Beef shank",
+                "1 cup Bone marrow",
+                "1 tsp Nihari masala",
+                "2 tbsp Ghee",
+                "1 tbsp paste of Ginger"
+            ],
+            "steps": []
+        },
+        {
+            "id": "dl-dl4",
+            "stateID": "DL",
+            "name": "Aloo Tikki Chaat",
+            "imageName": "fork.knife",
+            "subtitle": "Potato patty street food",
+            "history": "Crispy fried potato patties smashed and smothered with sweet yogurt, green chutney, and tamarind sauce.",
+            "ingredients": [
+                "200g Potatoes",
+                "1/2 cup Yogurt",
+                "1 cup Tamarind chutney",
+                "A handful of Mint chutney",
+                "1/2 cup Sev"
+            ],
+            "steps": []
+        },
+        {
+            "id": "dl-dl5",
+            "stateID": "DL",
+            "name": "Mughlai Paratha",
+            "imageName": "fork.knife",
+            "subtitle": "Stuffed egg flatbread",
+            "history": "A heavy, rich flatbread stuffed generously with minced meat and egg, deep-fried on a flat tawa.",
+            "ingredients": [
+                "1 cup Flour",
+                "500g Minced mutton",
+                "1/2 cup Eggs",
+                "2 medium chopped Onions",
+                "1 tsp Green chilies"
+            ],
+            "steps": []
+        },
+        {
+            "id": "ch-ch1",
+            "stateID": "CH",
+            "name": "Amritsari Kulcha",
+            "imageName": "fork.knife",
+            "subtitle": "Crispy stuffed bread",
+            "history": "Though originating in Amritsar, it is the absolute staple of Chandigarh, baked in a tandoor till crisp.",
+            "ingredients": [
+                "1 cup Refined flour",
+                "200g Potatoes",
+                "2 medium chopped Onion",
+                "1 tsp Coriander seeds",
+                "2 tbsp Butter"
+            ],
+            "steps": []
+        },
+        {
+            "id": "ch-ch2",
+            "stateID": "CH",
+            "name": "Rajma Chawal",
+            "imageName": "fork.knife",
+            "subtitle": "Kidney beans and rice",
+            "history": "The ultimate North Indian comfort food, cooked homestyle in almost every Chandigarh household.",
+            "ingredients": [
+                "1 cup Kidney beans",
+                "1 cup Basmati rice",
+                "2 medium chopped Onions",
+                "2 large diced Tomatoes",
+                "1 tsp Garam masala"
+            ],
+            "steps": []
+        },
+        {
+            "id": "ch-ch3",
+            "stateID": "CH",
+            "name": "Tandoori Chicken",
+            "imageName": "fork.knife",
+            "subtitle": "Char-grilled spiced chicken",
+            "history": "Marinated in yogurt and spices, then roasted intensely in a cylindrical clay oven.",
+            "ingredients": [
+                "500g Chicken",
+                "1/2 cup Yogurt",
+                "1 tsp Kashmiri red chilies",
+                "2 units Lemon",
+                "1 cup Tandoori masala"
+            ],
+            "steps": []
+        },
+        {
+            "id": "ch-ch4",
+            "stateID": "CH",
+            "name": "Paneer Tikka",
+            "imageName": "fork.knife",
+            "subtitle": "Grilled cottage cheese",
+            "history": "Vibrant cubes of paneer and vegetables grilled over charcoal, a quintessential party starter.",
+            "ingredients": [
+                "250g cubed Paneer",
+                "200g Capsicum",
+                "1/2 cup Yogurt",
+                "1 cup Besan",
+                "2 tbsp Mustard oil"
+            ],
+            "steps": []
+        },
+        {
+            "id": "ch-ch5",
+            "stateID": "CH",
+            "name": "Lassi",
+            "imageName": "fork.knife",
+            "subtitle": "Sweet yogurt drink",
+            "history": "A heavy, sweet, churned yogurt beverage traditionally served in a large brass glass with a dollop of malai.",
+            "ingredients": [
+                "1/2 cup Yogurt",
+                "1 tsp Sugar",
+                "1 tsp Cardamom",
+                "1/2 cup Malai (cream)"
+            ],
+            "steps": []
+        },
+        {
+            "id": "pb-pb5",
+            "stateID": "PB",
+            "name": "Pinni",
+            "imageName": "fork.knife",
+            "subtitle": "Winter sweet balls",
+            "history": "A heavily nutritive winter sweet loaded with ghee, wheat flour, and nuts to keep the body warm.",
+            "ingredients": [
+                "1 cup Wheat flour/Urad dal",
+                "2 tbsp Ghee",
+                "1 tsp Jaggery",
+                "2 tbsp Almonds",
+                "100g Edible gum (Goond)"
+            ],
+            "steps": []
+        },
+        {
+            "id": "pb-pb6",
+            "stateID": "PB",
+            "name": "Kada Prasad",
+            "imageName": "fork.knife",
+            "subtitle": "Sacred wheat sweet",
+            "history": "A divine, rich, and dense wheat halwa served historically in Gurudwaras as a blessing.",
+            "ingredients": [
+                "1 cup Coarse wheat flour",
+                "2 tbsp Ghee",
+                "1 tsp Sugar",
+                "2 cups Water"
+            ],
+            "steps": []
+        }
+    ]
+}

@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "BG-Cooking-Game.png",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}
